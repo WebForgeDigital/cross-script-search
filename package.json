@@ -1,0 +1,39 @@
+{
+  "name": "@webforge-digital/cross-script-search",
+  "version": "0.0.0",
+  "description": "Framework-agnostic TypeScript library for cross-script search and multilingual text matching.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WebForgeDigital/cross-script-search.git"
+  },
+  "keywords": [],
+  "author": "Kirill Bereznev",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/WebForgeDigital/cross-script-search/issues"
+  },
+  "homepage": "https://github.com/WebForgeDigital/cross-script-search#readme",
+  "private": true,
+  "devDependencies": {
+    "@leeoniya/ufuzzy": "1.0.19",
+    "@orama/orama": "3.1.18",
+    "@types/node": "26.6.12",
+    "any-ascii": "0.3.3",
+    "flexsearch": "0.8.212",
+    "fuse.js": "7.5.0",
+    "minisearch": "7.3.0",
+    "prettier": "3.10.3",
+    "transliteration": "2.7.0",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "unidecode": "1.1.0",
+    "vitest": "5.1.2"
+  }
+}
