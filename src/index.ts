@@ -9,3 +9,5 @@ export { armenian, russian, latin, defaultProfiles } from "./profiles";
 export { detectScript, detectScripts } from "./core/scripts";
 
 export type { WritingScript, DetectedScript } from "./core/scripts";
+
+export { createSearch } from "./core/search";
