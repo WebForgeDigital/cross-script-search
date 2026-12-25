@@ -9,6 +9,7 @@ import { createNormalizer } from "./prepare";
 import { createMatcher } from "../matching/matcher";
 
 import { createExhaustiveIndex } from "../indexing/exhaustive";
+import { createOptimizedIndex } from "../indexing/optimized";
 
 const MAX_TEXT_LENGTH = 1024;
 
@@ -20,7 +21,10 @@ export function createSearch<T extends SearchDocument = SearchDocument>(
   const normalizer = createNormalizer(config);
   const matcher = createMatcher(config);
 
-  const index = createExhaustiveIndex<T>();
+  const index =
+    config.indexStrategy === "optimized"
+      ? createOptimizedIndex<T>(config)
+      : createExhaustiveIndex<T>();
   const ids = new Set<string>();
 
   function prepareDocument(document: T): IndexedDocument<T> {

@@ -12,7 +12,14 @@ export function resolveConfig(config: SearchConfig = {}): ResolvedSearchConfig {
     }
   }
 
+  const indexStrategy = config.indexStrategy ?? "exhaustive";
+
+  if (indexStrategy !== "exhaustive" && indexStrategy !== "optimized") {
+    throw new RangeError("Invalid index strategy");
+  }
+
   return Object.freeze({
+    indexStrategy,
     profiles: Object.freeze([...(config.profiles ?? defaultProfiles)]),
     threshold,
     tokenFloor,

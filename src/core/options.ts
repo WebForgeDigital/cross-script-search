@@ -1,6 +1,9 @@
 import type { LanguageProfile } from "../profiles/types";
 
+export type IndexStrategy = "exhaustive" | "optimized";
+
 export interface SearchConfig {
+  readonly indexStrategy?: IndexStrategy;
   readonly profiles?: readonly LanguageProfile[];
 
   readonly threshold?: number;
@@ -17,6 +20,7 @@ export interface SearchConfig {
 }
 
 export interface ResolvedSearchConfig {
+  readonly indexStrategy: IndexStrategy;
   readonly profiles: readonly LanguageProfile[];
 
   readonly threshold: number;
