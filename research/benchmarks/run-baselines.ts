@@ -7,6 +7,7 @@ import { createFuseBaselines } from "./baselines/fuse";
 import { createMiniSearchBaselines } from "./baselines/minisearch";
 import { createFlexSearchBaselines } from "./baselines/flexsearch";
 import { createUFuzzyBaselines } from "./baselines/ufuzzy";
+import { createOramaBaselines } from "./baselines/orama";
 
 const dataset = generateDataset();
 
@@ -16,6 +17,7 @@ const engines = [
   ...createMiniSearchBaselines(),
   ...createFlexSearchBaselines(),
   ...createUFuzzyBaselines(),
+  ...createOramaBaselines(),
 ];
 
 const rows = [];
