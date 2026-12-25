@@ -5,6 +5,7 @@ import { evaluateEngine } from "./evaluate";
 import { createExactBaselines } from "./baselines/exact";
 import { createFuseBaselines } from "./baselines/fuse";
 import { createMiniSearchBaselines } from "./baselines/minisearch";
+import { createFlexSearchBaselines } from "./baselines/flexsearch";
 
 const dataset = generateDataset();
 
@@ -12,6 +13,7 @@ const engines = [
   ...createExactBaselines(),
   ...createFuseBaselines(),
   ...createMiniSearchBaselines(),
+  ...createFlexSearchBaselines(),
 ];
 
 const rows = [];
