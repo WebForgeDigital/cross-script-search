@@ -1,0 +1,33 @@
+# WebForge Cross-Script Search
+
+> Experimental zero-dependency TypeScript search engine for Armenian, Cyrillic and Latin writing systems.
+
+Package: @webforge-digital/cross-script-search
+Version: 0.1.0
+License: MIT
+Repository: https://github.com/WebForgeDigital/cross-script-search
+
+## Public API
+
+- createSearch
+- SearchDocument
+- SearchEngine
+- SearchResult
+- SearchConfig
+- LanguageProfile
+- IndexStrategy
+
+## Capabilities
+
+Unicode normalization, transliteration, phonetic matching, fuzzy matching, deterministic ranking and mutable in-memory indexes.
+
+## Limitations
+
+Not a translation engine or semantic search engine.
+The independent pilot did not meet its original recall targets.
+No independent security audit.
+
+## Documentation
+
+- https://github.com/WebForgeDigital/cross-script-search
+- https://webforge.am
