@@ -4,10 +4,15 @@ import { evaluateEngine } from "./evaluate";
 
 import { createExactBaselines } from "./baselines/exact";
 import { createFuseBaselines } from "./baselines/fuse";
+import { createMiniSearchBaselines } from "./baselines/minisearch";
 
 const dataset = generateDataset();
 
-const engines = [...createExactBaselines(), ...createFuseBaselines()];
+const engines = [
+  ...createExactBaselines(),
+  ...createFuseBaselines(),
+  ...createMiniSearchBaselines(),
+];
 
 const rows = [];
 
