@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "sha256": "aeb743dd0553bb2a8240d9c5c143f24b726483e4474359ae083c2d3ea6f3347a",
+  "documents": 129,
+  "queries": 541,
+  "developmentDocuments": 87,
+  "developmentQueries": 359,
+  "heldOutDocuments": 42,
+  "heldOutQueries": 182
+}

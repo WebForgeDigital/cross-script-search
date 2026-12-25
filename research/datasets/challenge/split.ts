@@ -25,30 +25,64 @@ export function createChallengeSplit(
     throw new Error("At least two leakage groups are required");
   }
 
-  const ranked = groups
-    .map((group) => ({
-      group,
-      rank: hash(JSON.stringify([seed, group])),
-    }))
-    .sort((a, b) =>
-      a.rank < b.rank
-        ? -1
-        : a.rank > b.rank
-          ? 1
-          : a.group < b.group
-            ? -1
-            : a.group > b.group
-              ? 1
-              : 0,
+  const strata = new Map<string, string[]>();
+
+  for (const group of groups) {
+    const categories = [
+      ...new Set(
+        corpus.entities
+          .filter((entity) => entity.leakageGroup === group)
+          .map((entity) => entity.category),
+      ),
+    ].sort();
+
+    const key = categories.join("+");
+    const members = strata.get(key) ?? [];
+    members.push(group);
+    strata.set(key, members);
+  }
+
+  const assignments: ChallengeSplitAssignment[] = [];
+
+  for (const [, members] of [...strata.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const ranked = members
+      .map((group) => ({
+        group,
+        rank: hash(JSON.stringify([seed, group])),
+      }))
+      .sort((a, b) => a.rank.localeCompare(b.rank) || a.group.localeCompare(b.group));
+
+    const heldOutCount =
+      members.length === 1
+        ? 0
+        : Math.min(members.length - 1, Math.max(1, Math.round(members.length * heldOutRatio)));
+
+    assignments.push(
+      ...ranked.map(({ group }, index) => ({
+        leakageGroup: group,
+        split: index < heldOutCount ? ("held-out" as const) : ("development" as const),
+      })),
+    );
+  }
+
+  if (!assignments.some((item) => item.split === "held-out")) {
+    const ranked = [...groups]
+      .map((group) => ({
+        group,
+        rank: hash(JSON.stringify([seed, group])),
+      }))
+      .sort((a, b) => a.rank.localeCompare(b.rank) || a.group.localeCompare(b.group));
+
+    const heldOutCount = Math.min(
+      groups.length - 1,
+      Math.max(1, Math.round(groups.length * heldOutRatio)),
     );
 
-  const heldOutCount = Math.min(
-    groups.length - 1,
-    Math.max(1, Math.round(groups.length * heldOutRatio)),
-  );
+    return ranked.map(({ group }, index) => ({
+      leakageGroup: group,
+      split: index < heldOutCount ? "held-out" : "development",
+    }));
+  }
 
-  return ranked.map(({ group }, index) => ({
-    leakageGroup: group,
-    split: index < heldOutCount ? "held-out" : "development",
-  }));
+  return assignments;
 }

@@ -68,8 +68,8 @@ console.log("===== BASELINE LEADERBOARD =====");
 console.log("Dataset:", dataset.version);
 console.log("Split: development");
 console.log("Engines:", engines.length);
-console.log("Documents: 56");
-console.log("Queries: 280");
+console.log("Documents:", dataset.documents.filter((d) => d.split === "development").length);
+console.log("Queries:", dataset.queries.filter((q) => q.split === "development").length);
 
 console.table(
   rows.map((row, index) => ({
