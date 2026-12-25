@@ -2,7 +2,7 @@
 
 The initial release targets Node.js 22+ and ES2022-compatible browsers.
 
-After publication:
+Install from npm:
 
 ```bash
 npm install @webforge-digital/cross-script-search

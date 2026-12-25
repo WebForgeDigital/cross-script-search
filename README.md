@@ -45,7 +45,7 @@ No external APIs, AI models or runtime dependencies are required.
 
 ## Installation
 
-After the initial npm release:
+Install from npm:
 
 ```bash
 npm install @webforge-digital/cross-script-search
