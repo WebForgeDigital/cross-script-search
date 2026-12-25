@@ -1,33 +1,40 @@
 # WebForge Cross-Script Search
 
-> Experimental zero-dependency TypeScript search engine for Armenian, Cyrillic and Latin writing systems.
+> Experimental zero-dependency TypeScript cross-script search.
 
 Package: @webforge-digital/cross-script-search
 Version: 0.1.0
 License: MIT
 Repository: https://github.com/WebForgeDigital/cross-script-search
 
-## Public API
-
-- createSearch
-- SearchDocument
-- SearchEngine
-- SearchResult
-- SearchConfig
-- LanguageProfile
-- IndexStrategy
-
-## Capabilities
-
-Unicode normalization, transliteration, phonetic matching, fuzzy matching, deterministic ranking and mutable in-memory indexes.
-
-## Limitations
-
-Not a translation engine or semantic search engine.
 The independent pilot did not meet its original recall targets.
-No independent security audit.
+This library does not perform translation or semantic retrieval.
 
 ## Documentation
 
-- https://github.com/WebForgeDigital/cross-script-search
-- https://webforge.am
+- [README.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/README.md)
+- [docs/README.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/README.md)
+- [docs/api-contract.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/api-contract.md)
+- [docs/api-reference.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/api-reference.md)
+- [docs/architecture.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/architecture.md)
+- [docs/benchmarks.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/benchmarks.md)
+- [docs/browser-compatibility.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/browser-compatibility.md)
+- [docs/configuration.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/configuration.md)
+- [docs/error-handling.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/error-handling.md)
+- [docs/faq.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/faq.md)
+- [docs/getting-started.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/getting-started.md)
+- [docs/index-strategies.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/index-strategies.md)
+- [docs/index-strategy.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/index-strategy.md)
+- [docs/installation.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/installation.md)
+- [docs/language-profiles.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/language-profiles.md)
+- [docs/matching-and-ranking.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/matching-and-ranking.md)
+- [docs/performance.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/performance.md)
+- [docs/quick-start.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/quick-start.md)
+- [docs/research-specification.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/research-specification.md)
+- [docs/security.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/security.md)
+- [docs/troubleshooting.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/docs/troubleshooting.md)
+- [examples/README.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/examples/README.md)
+- [CHANGELOG.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/CHANGELOG.md)
+- [SECURITY.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/SECURITY.md)
+- [SUPPORT.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/SUPPORT.md)
+- [validation/reports/conclusion.md](https://github.com/WebForgeDigital/cross-script-search/blob/main/validation/reports/conclusion.md)

@@ -16,7 +16,9 @@
     "research:failures": "tsx research/benchmarks/analyze-failures.ts",
     "build": "tsup",
     "prepack": "npm run build",
-    "test:package": "node scripts/package-smoke.mjs"
+    "test:package": "node scripts/package-smoke.mjs",
+    "docs:llms": "node scripts/generate-llms.mjs",
+    "test:examples": "node examples/basic-search.mjs && node examples/product-catalog.mjs && node examples/custom-profile.mjs"
   },
   "repository": {
     "type": "git",

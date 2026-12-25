@@ -1,0 +1,1366 @@
+# WebForge Cross-Script Search
+
+> Experimental zero-dependency TypeScript cross-script search.
+
+Package: @webforge-digital/cross-script-search
+Version: 0.1.0
+License: MIT
+Repository: https://github.com/WebForgeDigital/cross-script-search
+
+The independent pilot did not meet its original recall targets.
+This library does not perform translation or semantic retrieval.
+
+## Source: README.md
+
+# WebForge Cross-Script Search
+
+[![CI](https://github.com/WebForgeDigital/cross-script-search/actions/workflows/ci.yml/badge.svg)](https://github.com/WebForgeDigital/cross-script-search/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Runtime dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+
+A lightweight, zero-dependency TypeScript search engine for matching names and short text across Armenian, Cyrillic and Latin writing systems.
+
+Built by [WebForge Digital](https://webforge.am).
+
+[![npm version](https://img.shields.io/npm/v/@webforge-digital/cross-script-search)](https://www.npmjs.com/package/@webforge-digital/cross-script-search)
+[![npm downloads](https://img.shields.io/npm/dw/@webforge-digital/cross-script-search)](https://www.npmjs.com/package/@webforge-digital/cross-script-search)
+[![TypeScript](https://img.shields.io/badge/TypeScript-supported-blue.svg)](https://www.typescriptlang.org/)
+
+## Why?
+
+Users often search for the same name using different alphabets, romanization conventions or spelling variations.
+
+For example:
+
+- Armenian: Արմենպրես
+- Cyrillic: Арменпресс
+- Latin: Armenpress
+
+Cross-Script Search combines Unicode normalization, transliteration, phonetic normalization and fuzzy matching in a single local search engine.
+
+No external APIs, AI models or runtime dependencies are required.
+
+## Features
+
+- Armenian, Russian Cyrillic and Latin profiles.
+- Cross-script matching.
+- Unicode-aware normalization.
+- Phonetic matching.
+- Typographical error tolerance.
+- Token-aware prefix matching.
+- Numeric identifier protection.
+- Deterministic ranking.
+- Exhaustive and optimized candidate retrieval.
+- Extensible language profiles.
+- Mutable in-memory search index.
+- TypeScript generics.
+- ESM and CommonJS distributions.
+- Browser-compatible ES2022 bundle.
+
+## Installation
+
+After the initial npm release:
+
+```bash
+npm install @webforge-digital/cross-script-search
+```
+
+## Quick start
+
+```typescript
+import { createSearch } from "@webforge-digital/cross-script-search";
+
+const search = createSearch();
+
+search.addAll([
+  { id: "1", text: "Արմենպրես" },
+  { id: "2", text: "Москва" },
+  { id: "3", text: "Samsung Galaxy S24" },
+]);
+
+console.log(search.search("Armenpress"));
+console.log(search.search("Moskva"));
+console.log(search.search("Samsung Galaxy S24"));
+```
+
+## Typed documents
+
+```typescript
+import { createSearch, type SearchDocument } from "@webforge-digital/cross-script-search";
+
+interface Product extends SearchDocument {
+  readonly price: number;
+}
+
+const search = createSearch<Product>();
+
+search.add({
+  id: "phone",
+  text: "Samsung Galaxy S24",
+  price: 500,
+});
+
+const results = search.search("Samsung Galaxy S24", {
+  limit: 5,
+});
+```
+
+Additional document fields are preserved in search results.
+
+## API
+
+| Method                    | Description                  |
+| ------------------------- | ---------------------------- |
+| `add(document)`           | Insert a document            |
+| `addAll(documents)`       | Insert a batch               |
+| `update(document)`        | Replace an existing document |
+| `remove(id)`              | Remove a document            |
+| `clear()`                 | Clear the index              |
+| `search(query, options?)` | Return ranked matches        |
+| `size`                    | Number of indexed documents  |
+
+Each search result contains a document, a score and a match kind.
+
+Scores are ranking values, not probabilities.
+
+## Configuration
+
+```typescript
+const search = createSearch({
+  indexStrategy: "optimized",
+  threshold: 0.82,
+  tokenFloor: 0.65,
+  prefixMatching: true,
+  numericGuard: true,
+  shortTolerance: true,
+  extendedPhonetics: true,
+});
+```
+
+The default exhaustive strategy prioritizes simplicity and lower index memory overhead.
+
+The optimized strategy reduces candidate evaluation while preserving ranked-result parity in the tested workloads.
+
+## Research and evaluation
+
+The project includes reproducible synthetic research datasets, competitive baselines and regression tests.
+
+### Frozen challenge evaluation
+
+| Metric                      | Result |
+| --------------------------- | -----: |
+| Positive queries            |    168 |
+| Negative queries            |     14 |
+| Recall@1                    | 98.21% |
+| Recall@5                    | 98.21% |
+| Observed negative-query FPR |     0% |
+
+### Real-world pilot
+
+| Metric                          | Result |
+| ------------------------------- | -----: |
+| Entities                        |     91 |
+| Queries                         |    409 |
+| Recall@5                        | 84.68% |
+| Returned-result micro precision |   100% |
+| Observed negative-query FPR     |     0% |
+| Typographical-error recall      | 97.67% |
+
+The real-world pilot did not meet the original recall acceptance targets. Multilingual labels include translations that are outside the intended transliteration task.
+
+The pilot uses automatically generated relevance labels and relatively simple negative queries. These results do not establish universal accuracy or superiority over competing libraries.
+
+See [the research conclusion](validation/reports/conclusion.md).
+
+## Performance
+
+The optimized index has been evaluated against the exhaustive strategy on synthetic workloads containing up to 100,000 documents.
+
+Performance depends on document length, query distribution, runtime and hardware.
+
+See [performance documentation](docs/performance.md).
+
+## Compatibility
+
+- Node.js 22 or newer.
+- ES2022-compatible browsers.
+- ESM and CommonJS.
+- TypeScript declarations for both module formats.
+
+See CI results for tested runtime and browser combinations.
+
+## Development
+
+```bash
+npm ci
+npm run typecheck
+npm test
+npm run build
+```
+
+For package and browser smoke tests:
+
+```bash
+npx playwright install chromium firefox webkit
+npm run test:package
+```
+
+## Limitations
+
+This is an experimental v0.1.0 library.
+
+- It is not a translation engine.
+- It is not a semantic search engine.
+- It is not a full-text search server.
+- Transliteration can be ambiguous.
+- Language coverage is intentionally limited.
+- Custom profiles are trusted executable code.
+- Search runs synchronously in memory.
+- No independent security audit has been performed.
+
+See [security documentation](docs/security.md).
+
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [API contract](docs/api-contract.md)
+- [Performance](docs/performance.md)
+- [Security](docs/security.md)
+- [Research specification](docs/research-specification.md)
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+
+## Examples
+
+- [Basic cross-script search](examples/basic-search.mjs)
+- [Product catalog](examples/product-catalog.mjs)
+- [Custom language profile](examples/custom-profile.mjs)
+
+Run the examples using `npm run build` followed by
+`npm run test:examples`.
+
+## Documentation index
+
+See the [complete documentation index](docs/README.md).
+
+## Machine-readable documentation
+
+- [llms.txt](llms.txt): documentation index.
+- [llms-full.txt](llms-full.txt): consolidated technical documentation.
+
+Regenerate using `npm run docs:llms`.
+
+## Community and maintenance
+
+- [Support](SUPPORT.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Software citation](CITATION.cff)
+
+## Author
+
+Kirill Bereznev — Founder of WebForge Digital.
+
+- [WebForge Digital](https://webforge.am)
+- [GitHub organization](https://github.com/WebForgeDigital)
+
+## Creator & Maintainer
+
+<img src="https://raw.githubusercontent.com/WebForgeDigital/cross-script-search/main/assets/kirill-bereznev.jpg" alt="Kirill Bereznev, Founder of WebForge Digital" width="120" align="left" />
+
+**Kirill Bereznev**
+
+Founder & Software Engineer at WebForge Digital.
+
+Creator of WebForge Cross-Script Search and WebForge Widget SDK.
+
+[Official website](https://webforge.am) ·
+[GitHub Organization](https://github.com/WebForgeDigital)
+
+<br clear="all" />
+
+## License
+
+MIT.
+
+---
+
+## Source: docs/README.md
+
+# WebForge Cross-Script Search Documentation
+
+Technical documentation for the experimental v0.1.0 release.
+
+- [Public API Contract](api-contract.md)
+- [API reference](api-reference.md)
+- [WebForge Cross-Script Search Architecture](architecture.md)
+- [Benchmarks and research](benchmarks.md)
+- [Browser and runtime compatibility](browser-compatibility.md)
+- [Configuration](configuration.md)
+- [Error handling](error-handling.md)
+- [Frequently asked questions](faq.md)
+- [Getting started](getting-started.md)
+- [Index strategies](index-strategies.md)
+- [Candidate Retrieval Architecture](index-strategy.md)
+- [Installation](installation.md)
+- [Language profiles](language-profiles.md)
+- [Matching and ranking](matching-and-ranking.md)
+- [Performance Validation](performance.md)
+- [Quick start](quick-start.md)
+- [WebForge Cross-Script Search](research-specification.md)
+- [Security and Resource Boundaries](security.md)
+- [Troubleshooting](troubleshooting.md)
+
+---
+
+## Source: docs/api-contract.md
+
+# Public API Contract
+
+## Status
+
+Proposed API for v0.1.0.
+
+## Factory
+
+createSearch<T>(config?: SearchConfig): SearchEngine<T>
+
+The factory is implemented in the implementation phase.
+
+## Documents
+
+Documents require a non-empty string ID and text.
+
+Additional application-specific fields are supported
+through the generic document type.
+
+Document text is preserved in search results.
+
+## Mutation
+
+- add: reject duplicate IDs.
+- addAll: validate the entire batch before mutation.
+- update: replace an existing document.
+- update: reject unknown IDs.
+- remove: return false for unknown IDs.
+- clear: remove all documents.
+
+Indexed fields must be snapshotted so that caller
+mutation cannot silently invalidate the index.
+
+## Search
+
+- Default limit: 10.
+- Limit must be a non-negative safe integer.
+- Zero limit returns an empty result.
+- Empty normalized queries return an empty result.
+- Results contain the original document and match evidence.
+- Equal-ranked results use deterministic ID ordering.
+
+## Scores
+
+Scores are ranking values, not probabilities.
+
+Their exact range and calibration will be finalized
+during implementation.
+
+## Language profiles
+
+Profiles provide deterministic transliteration.
+
+Profile IDs must be unique.
+
+Profile ordering and overlapping script support
+must have documented deterministic resolution.
+
+Built-in profiles are Armenian, Russian and Latin.
+
+## Compatibility
+
+- TypeScript
+- Modern browsers
+- Node.js
+- ESM and CommonJS release targets
+
+No network access is required.
+
+## Non-goals
+
+- Semantic retrieval
+- General-purpose full-text indexing
+- Translation
+- Identity verification
+- Guaranteed equivalence of personal names
+
+---
+
+## Source: docs/api-reference.md
+
+# API reference
+
+## createSearch
+
+```typescript
+createSearch<T extends SearchDocument>(
+  options?: SearchConfig
+): SearchEngine<T>
+```
+
+Creates an independent in-memory search engine.
+
+## SearchDocument
+
+```typescript
+interface SearchDocument {
+  readonly id: string;
+  readonly text: string;
+}
+```
+
+Additional fields can be supplied through generic document types.
+
+## SearchEngine
+
+| Member                  | Return type             | Description                  |
+| ----------------------- | ----------------------- | ---------------------------- |
+| size                    | number                  | Indexed document count       |
+| add(document)           | void                    | Insert a document            |
+| addAll(documents)       | void                    | Insert a batch               |
+| update(document)        | void                    | Replace an existing document |
+| remove(id)              | boolean                 | Remove a document            |
+| clear()                 | void                    | Remove all documents         |
+| search(query, options?) | readonly SearchResult[] | Retrieve ranked results      |
+
+## SearchOptions
+
+The optional limit is a nonnegative safe integer.
+The default is 10.
+
+## SearchResult
+
+Contains document, score and match.
+
+Match kinds:
+
+- original
+- canonical
+- phonetic
+- prefix
+- fuzzy
+
+Scores are ranking values, not confidence probabilities.
+
+## Language profiles
+
+The package exports armenian, russian, latin and defaultProfiles.
+
+See [language profiles](language-profiles.md).
+
+## Script detection
+
+detectScript and detectScripts provide Unicode writing-system detection.
+
+See [API contract](api-contract.md) for additional behavioral details.
+
+---
+
+## Source: docs/architecture.md
+
+# WebForge Cross-Script Search Architecture
+
+## Status
+
+Architecture draft for v0.1.0.
+
+## Scope
+
+Specialized cross-script entity-name retrieval.
+
+Initial profiles:
+
+- Armenian
+- Russian
+- Latin
+
+## Principles
+
+- Zero runtime dependencies.
+- Deterministic local execution.
+- Browser and Node.js compatibility.
+- Explicit language profiles.
+- Bounded normalization and matching.
+- Preserve original document text.
+- No external services.
+- No corpus-specific matching rules.
+
+## Layers
+
+1. Public API
+2. Search engine orchestration
+3. Language profile registry
+4. Unicode normalization
+5. Candidate retrieval
+6. Matching and acceptance
+7. Deterministic ranking
+
+## Dependency direction
+
+Public API depends on the core.
+
+Core depends on abstract contracts.
+
+Language profiles implement normalization contracts.
+
+Indexing and matching implement core contracts.
+
+Production code must not import research modules.
+
+## Search pipeline
+
+1. Validate input.
+2. Normalize query.
+3. Generate bounded representations.
+4. Retrieve candidates.
+5. Evaluate matching evidence.
+6. Apply acceptance policy.
+7. Rank accepted candidates.
+8. Return original documents.
+
+## Index strategy
+
+The exhaustive index is the correctness reference.
+
+Optimized candidate retrieval must be evaluated
+against exhaustive retrieval before becoming default.
+
+## Research preservation
+
+Experimental V2 remains an unchanged reference.
+
+The selected research configuration uses:
+
+- Similarity threshold: 0.82
+- Token floor: 0.65
+
+Production changes require regression evaluation.
+
+## Limitations
+
+The library is not a translation engine, semantic
+search engine or identity verification system.
+
+Language support does not guarantee linguistic
+equivalence across all names and transliterations.
+
+---
+
+## Source: docs/benchmarks.md
+
+# Benchmarks and research
+
+## Frozen synthetic challenge
+
+- 168 positive held-out queries.
+- 14 negative held-out queries.
+- Recall@1: 98.21%.
+- Recall@5: 98.21%.
+- Observed negative-query FPR: 0%.
+
+## Real-world pilot
+
+- 91 entities.
+- 409 queries.
+- Recall@5: 84.68%.
+- Returned-result micro precision: 100%.
+- Observed negative-query FPR: 0%.
+
+The real-world pilot did not meet the original recall acceptance
+targets.
+
+The corpus includes multilingual translations, automatically
+assigned relevance labels and relatively simple negative queries.
+
+The results do not establish universal superiority over competing
+libraries.
+
+See [research conclusion](../validation/reports/conclusion.md)
+and [performance](performance.md).
+
+The real-world raw corpus and detailed reports are not currently
+distributed in this repository.
+
+---
+
+## Source: docs/browser-compatibility.md
+
+# Browser and runtime compatibility
+
+The package targets ES2022.
+
+The CI matrix includes Node.js 22, 24 and 26.
+
+Package smoke tests cover:
+
+- External ESM consumers.
+- External CommonJS consumers.
+- TypeScript NodeNext declarations.
+- Chromium.
+- Firefox.
+- WebKit.
+
+The release preparation CI run passed.
+
+A local macOS Firefox profile-directory launch error was observed.
+Firefox testing is performed in Linux CI.
+
+Physical mobile device compatibility has not been independently tested.
+
+---
+
+## Source: docs/configuration.md
+
+# Configuration
+
+| Option            | Default         |
+| ----------------- | --------------- |
+| indexStrategy     | exhaustive      |
+| threshold         | 0.82            |
+| tokenFloor        | 0.65            |
+| prefixMatching    | true            |
+| numericGuard      | true            |
+| shortTolerance    | true            |
+| extendedPhonetics | true            |
+| profiles          | defaultProfiles |
+
+Threshold and tokenFloor accept finite numbers between zero and one.
+
+Lower thresholds may increase recall and irrelevant matches.
+
+The optimized strategy is optional and can consume more memory.
+
+Custom profiles replace the default profile list when explicitly supplied.
+
+```typescript
+import { createSearch } from "@webforge-digital/cross-script-search";
+
+const search = createSearch({
+  indexStrategy: "optimized",
+  threshold: 0.82,
+  tokenFloor: 0.65,
+});
+```
+
+---
+
+## Source: docs/error-handling.md
+
+# Error handling
+
+Public operations validate runtime input.
+
+Applications should handle errors caused by:
+
+- Invalid or duplicate document IDs.
+- Missing or invalid document text.
+- Updates to unknown document IDs.
+- Invalid search configuration.
+- Invalid result limits.
+- Excessive text length.
+- Invalid custom profile output.
+- Reentrant operations.
+
+Raw text is limited to 1024 UTF-16 code units.
+
+Normalized representations are subject to additional length limits.
+
+Error messages should not be treated as a stable machine-readable API.
+
+---
+
+## Source: docs/faq.md
+
+# Frequently asked questions
+
+## Does the library use AI?
+
+No. Matching is deterministic and local.
+
+## Does it translate text?
+
+No.
+
+## Does it support every Cyrillic language?
+
+No. The initial Cyrillic profile focuses on Russian.
+
+## Does it require a server?
+
+No. It can run locally in supported browsers or Node.js.
+
+## Is it a replacement for Elasticsearch?
+
+No. It focuses on matching names and short text.
+
+## Does it have runtime dependencies?
+
+No.
+
+## Is it production-certified?
+
+No. Version 0.1.0 is experimental and has not undergone
+an independent security audit.
+
+---
+
+## Source: docs/getting-started.md
+
+# Getting started
+
+Cross-Script Search matches names and short text across supported
+writing systems.
+
+1. Install the package.
+2. Create a search engine.
+3. Add documents with unique IDs.
+4. Search using original or romanized text.
+5. Inspect ranked results.
+6. Update or remove documents when application data changes.
+
+See [installation](installation.md) and [quick start](quick-start.md).
+
+Translation, semantic retrieval and identity verification are outside
+the intended scope.
+
+---
+
+## Source: docs/index-strategies.md
+
+# Index strategies
+
+## Exhaustive
+
+The default strategy evaluates indexed documents directly.
+
+It prioritizes simpler retrieval and lower index memory overhead.
+
+## Optimized
+
+Uses posting maps and candidate bounds to reduce matching work.
+
+The optimized and exhaustive strategies produced identical ranked
+results in the existing parity regression suite.
+
+This is tested evidence, not a mathematical guarantee for every
+possible custom profile or input.
+
+See [performance](performance.md) for synthetic scale measurements.
+
+---
+
+## Source: docs/index-strategy.md
+
+# Index strategy
+
+The initial index architecture has been implemented.
+
+See the current [index strategies documentation](index-strategies.md), [architecture](architecture.md) and [performance measurements](performance.md).
+
+---
+
+## Source: docs/installation.md
+
+# Installation
+
+The initial release targets Node.js 22+ and ES2022-compatible browsers.
+
+After publication:
+
+```bash
+npm install @webforge-digital/cross-script-search
+```
+
+## Build from source
+
+```bash
+git clone https://github.com/WebForgeDigital/cross-script-search.git
+cd cross-script-search
+npm ci
+npm run build
+```
+
+The package provides ESM, CommonJS and TypeScript declarations.
+It has no runtime dependencies.
+
+---
+
+## Source: docs/language-profiles.md
+
+# Language profiles
+
+Built-in profiles cover Armenian, Russian Cyrillic and Latin text.
+
+Writing-system detection does not imply support for every language
+using that writing system.
+
+## Custom profile interface
+
+```typescript
+interface LanguageProfile {
+  readonly id: string;
+  readonly scripts: readonly string[];
+  supports(character: string): boolean;
+  transliterate(text: string): string;
+}
+```
+
+Profiles should use unique IDs and deterministic transformations.
+
+The transliterate method receives complete text, not only an
+individual character.
+
+Custom profiles are trusted executable code. They are not sandboxed.
+
+See [custom profile example](../examples/custom-profile.mjs).
+
+---
+
+## Source: docs/matching-and-ranking.md
+
+# Matching and ranking
+
+The search pipeline combines:
+
+- Unicode normalization.
+- Language profile transformations.
+- Canonical and phonetic representations.
+- Numeric identifier checks.
+- Token-aware prefix matching.
+- Unicode-aware edit distance.
+- Configurable fuzzy matching.
+- Deterministic Top-K ranking.
+
+Exact original, canonical and phonetic matches receive different
+ranking scores.
+
+Equal scores are ordered by document ID.
+
+Numeric protection helps distinguish product identifiers, but is not
+a substitute for application-specific identifier validation.
+
+Transliteration can collapse different names into similar forms.
+
+---
+
+## Source: docs/performance.md
+
+# Performance Validation
+
+## Methodology
+
+- Node.js 26.13.0
+- Synthetic multilingual collections
+- Collection sizes: 100, 1,000, 10,000, 100,000
+- 10 distinct queries
+- 2 warmup rounds
+- 100 measured searches per strategy and collection size
+- Search result limit: 5 during latency measurements
+- Full result parity checked separately
+- Heap measurements with exposed garbage collection
+- 100 add, update and remove operations per strategy
+
+## Results
+
+| Documents | Exhaustive P95 (ms) | Optimized P95 (ms) | Candidate reduction |
+| --------: | ------------------: | -----------------: | ------------------: |
+|       100 |               0.135 |              0.076 |              85.90% |
+|      1000 |               1.142 |              0.625 |              84.15% |
+|     10000 |              11.340 |              6.999 |              82.21% |
+|    100000 |             122.493 |             85.338 |              82.02% |
+
+## Large collection results
+
+| Metric           | Exhaustive | Optimized |
+| ---------------- | ---------: | --------: |
+| P50 latency (ms) |     56.155 |     9.689 |
+| P95 latency (ms) |    122.493 |    85.338 |
+| P99 latency (ms) |    130.358 |    86.206 |
+| Build time (ms)  |    437.051 |   677.038 |
+| Heap delta (MiB) |     88.149 |   186.140 |
+
+## Correctness
+
+- 388 automated tests passed.
+- 30 test files passed.
+- 941 frozen queries checked against the selected V2 reference.
+- 11,292 differential comparisons across 12 configurations.
+- Full result parity at all four benchmark collection sizes.
+- Mutation parity checks passed.
+- Both frozen dataset integrity checks passed.
+
+## Reproduction
+
+Run:
+
+    node --expose-gc --import tsx benchmarks/index-comparison.ts
+
+## Limitations
+
+- Synthetic data is not representative of every production workload.
+- Repeated names and unique numeric identifiers favor numeric filtering.
+- Some fuzzy queries are slower with the optimized strategy.
+- Heap measurements are approximate.
+- Optimized indexing increases memory consumption and mutation costs.
+- Worst-case candidate retrieval remains linear.
+- Browser and independent real-world benchmarks remain pending.
+- Differential testing does not establish universal equivalence for
+  every possible custom profile and configuration.
+
+## Strategy selection
+
+The exhaustive strategy remains the default pending final QA.
+
+The optimized strategy is available through:
+
+    createSearch({ indexStrategy: "optimized" })
+
+The performance gate passed for the measured synthetic workload.
+This is not a public release readiness certification.
+
+---
+
+## Source: docs/quick-start.md
+
+# Quick start
+
+```typescript
+import { createSearch } from "@webforge-digital/cross-script-search";
+
+const search = createSearch();
+
+search.addAll([
+  { id: "hy", text: "Արմենպրես" },
+  { id: "ru", text: "Москва" },
+  { id: "en", text: "Samsung Galaxy S24" },
+]);
+
+console.log(search.search("Armenpress"));
+console.log(search.search("Moskva"));
+console.log(search.search("Samsung Galaxy S24"));
+```
+
+Results are ranked by score. Each result contains the original
+document snapshot, score and match kind.
+
+---
+
+## Source: docs/research-specification.md
+
+# WebForge Cross-Script Search
+
+## Project status
+
+Experimental research. No production release.
+
+Created by Kirill Bereznev, founder of WebForge Digital.
+
+## Problem
+
+Conventional search systems may fail to match equivalent
+names written using different scripts or romanization conventions.
+
+Examples:
+
+- Երևան / Yerevan / Erevan
+- Москва / Moskva
+- Գյումրի / Gyumri
+- Хачатурян / Khachaturyan / Khachaturian
+
+## Objective
+
+Evaluate whether a reusable cross-script text preparation
+and matching layer can improve search relevance and reduce
+integration complexity.
+
+## Initial language scope
+
+- Armenian: hy
+- Russian: ru
+- English and Latin-script matching: en
+
+## Future language profiles
+
+- Georgian: ka
+- Ukrainian: uk
+- Greek: el
+- Spanish: es
+- German: de
+- French: fr
+- Turkish: tr
+- Portuguese: pt
+
+Additional scripts require independent linguistic validation.
+
+## Candidate capabilities
+
+- Unicode normalization
+- Script detection
+- Language-aware text normalization
+- Transliteration variant generation
+- Configurable aliases
+- Query expansion
+- Match scoring
+- Search engine integration
+
+## Design constraints
+
+- TypeScript-first
+- Framework-agnostic
+- Browser and Node.js compatibility
+- Deterministic behavior
+- No mandatory external services
+- No mandatory AI models
+- Extensible language profiles
+- MIT license
+- Preserve original text
+- Bounded variant generation
+- Avoid uncontrolled false matches
+
+## Non-goals
+
+- General-purpose translation
+- Universal linguistic correctness
+- Replacing full-text search engines
+- Semantic search or RAG
+- Identity verification
+- Automatic entity equivalence without evidence
+
+## Competitor baselines
+
+- Fuse.js
+- MiniSearch
+- FlexSearch
+- uFuzzy
+- Orama
+- transliteration
+- AnyAscii
+- Unidecode
+
+Evaluate both default and optimized configurations.
+
+Include combinations of transliteration and fuzzy search.
+
+## Dataset requirements
+
+- Original-script queries
+- Latin-script queries
+- Alternative romanization
+- Mixed-script queries
+- Typographical errors
+- Diacritic differences
+- Ambiguous names
+- Hard negatives
+- No-match queries
+
+Separate development and held-out evaluation data
+by entity to reduce leakage.
+
+Record dataset provenance and licensing.
+
+## Evaluation metrics
+
+- Recall@1
+- Recall@5
+- Precision@5
+- Mean Reciprocal Rank
+- False positive rate on no-match queries
+- Query latency
+- Index construction time
+- Memory consumption
+- Bundle size
+- Integration complexity
+
+## Preliminary acceptance criteria
+
+- Reproducible benchmark results
+- Target improvement of 10 percentage points in Recall@5
+  over the strongest comparable baseline
+- No material regression in precision
+- Bounded false positive rate
+- Practical integration advantages
+- No test-set-specific alias tuning
+
+Acceptance thresholds must be finalized before
+held-out evaluation.
+
+## Release gate
+
+Do not publish a production package until its practical
+advantage has been demonstrated.
+
+If the experiment fails, narrow the scope or archive
+the research rather than publish a redundant library.
+
+---
+
+## Source: docs/security.md
+
+# Security and Resource Boundaries
+
+Cross-Script Search is a synchronous, in-process search library.
+
+## Implemented protections
+
+- Runtime configuration and input validation.
+- Validation of language profile structures.
+- Raw text limit of 1024 UTF-16 code units.
+- Normalized text limit of 4096 UTF-16 code units.
+- Intermediate profile expansion validation.
+- Duplicate document ID rejection.
+- Batch validation before index mutation.
+- Sparse batch rejection.
+- Safe handling of prototype-like identifiers.
+- Shallow immutable document snapshots.
+- Reentrant operation protection per engine instance.
+- Exception recovery for validation and profile failures.
+- Bounded Top-K result ranking.
+- Deterministic result ordering.
+- Zero runtime package dependencies.
+
+## Trust model
+
+Custom language profiles are trusted executable JavaScript.
+
+They are not sandboxed and must be deterministic.
+
+Documents should be plain records with enumerable fields.
+Nested metadata is not deeply cloned or frozen.
+
+The operation guard prevents nested operations on the same
+engine instance. Independent instances remain usable.
+
+## Resource limitations
+
+Top-K ranking bounds retained ranking entries by the
+requested result limit.
+
+It does not bound total index memory, candidate retrieval
+memory, or fuzzy matching CPU consumption.
+
+Edit distance remains quadratic in the worst case.
+
+The library does not enforce a collection size limit,
+execution deadline, or cancellation mechanism.
+
+Applications processing untrusted workloads should apply
+request limits and appropriate worker or process isolation.
+
+## Security validation
+
+Security validation includes malformed inputs, profile
+failures, mutation consistency, Unicode boundaries,
+reentrant operations, ranking parity and dependency audits.
+
+Automated tests and dependency audits do not constitute
+an independent security assessment.
+
+---
+
+## Source: docs/troubleshooting.md
+
+# Troubleshooting
+
+## No result for a translated name
+
+The engine performs cross-script matching, not translation.
+Add application-specific aliases where needed.
+
+## Too many irrelevant results
+
+Review threshold, tokenFloor and the selected language profiles.
+
+## Product model numbers do not match
+
+Numeric protection may intentionally reject differing identifiers.
+
+## Search is slow
+
+Measure the actual workload. Compare exhaustive and optimized indexes.
+
+Consider running synchronous searches inside a worker for large
+or latency-sensitive browser workloads.
+
+## Browser installation problems
+
+Install the required Playwright browsers before package smoke tests.
+
+---
+
+## Source: examples/README.md
+
+# Examples
+
+Build the library before running examples:
+
+```bash
+npm ci
+npm run build
+npm run test:examples
+```
+
+- basic-search.mjs: cross-script retrieval.
+- product-catalog.mjs: numeric protection and document updates.
+- custom-profile.mjs: minimal custom profile demonstration.
+
+The Greek demonstration is illustrative and is not a complete
+Greek language profile.
+
+Examples import the local build. External applications should import
+@webforge-digital/cross-script-search.
+
+---
+
+## Source: CHANGELOG.md
+
+# Changelog
+
+## 0.1.0
+
+Initial experimental release.
+
+### Added
+
+- Armenian, Russian Cyrillic and Latin language profiles.
+- Unicode and phonetic normalization.
+- Cross-script fuzzy matching.
+- Deterministic ranking and bounded Top-K selection.
+- Exhaustive and optimized candidate indexes.
+- Document insertion, updates and removal.
+- Configurable matching policies.
+- Custom language profiles.
+- Runtime input validation.
+- ESM and CommonJS packages.
+- TypeScript declarations.
+- Research datasets and competitive benchmarks.
+- 495 automated tests.
+- External package and browser smoke tests.
+
+### Known limitations
+
+- Real-world pilot recall remains below the original acceptance targets.
+- Translation and semantic matching are not supported.
+- Language profiles are intentionally limited.
+- No independent security audit.
+
+---
+
+## Source: SECURITY.md
+
+# Security Policy
+
+## Supported versions
+
+The latest published experimental release is the primary supported version.
+
+## Reporting a vulnerability
+
+Please use GitHub private vulnerability reporting if enabled.
+
+If private reporting is unavailable, contact WebForge Digital through https://webforge.am and request a confidential reporting channel.
+
+Do not disclose sensitive exploit details in public issues.
+
+## Security model
+
+See [docs/security.md](docs/security.md).
+
+This project has not undergone an independent security audit.
+
+---
+
+## Source: SUPPORT.md
+
+# Support
+
+## Documentation
+
+Start with the documentation index in docs/README.md.
+
+## Bug reports
+
+Report reproducible issues at:
+
+https://github.com/WebForgeDigital/cross-script-search/issues
+
+Include the package version, runtime, indexed text, query,
+configuration and expected result.
+
+Do not include confidential customer data.
+
+## Security
+
+Follow SECURITY.md for private vulnerability reporting.
+
+## Commercial integrations
+
+Contact WebForge Digital through:
+
+https://webforge.am
+
+## Project status
+
+This is an experimental open-source project.
+No guaranteed response time or support SLA is provided.
+
+---
+
+## Source: validation/reports/conclusion.md
+
+# Independent Pilot Conclusion
+
+## Results
+
+- 91 real-world entities.
+- 409 queries: 359 positive and 50 negative.
+- Recall@1: 84.68%.
+- Recall@5: 84.68%.
+- Returned-result micro precision: 100%.
+- Negative-query false positive rate: 0%.
+- Original-script recall: 100%.
+- Typographical-error recall: 97.67%.
+- Multilingual-label recall: 70.88%.
+- Identical ranked document IDs across both index strategies.
+
+## Competitive validation
+
+81 configurations and 33,129 search operations.
+
+WebForge V2 ranked 12th under the benchmark sorting policy.
+
+Multi-transliteration + MiniSearch + RRF achieved
+92.76% recall@5 with 0% observed negative-query FPR.
+
+No configuration passed the original quality gate.
+
+## Release decision
+
+Conditional GO for an experimental v0.1.0 release.
+
+The independent pilot did not meet the original recall targets.
+This result must not be represented as a passed quality gate.
+
+The library is a cross-script matching engine, not a
+translation or semantic search engine.
+
+## Limitations
+
+- Small, nonrandom corpus.
+- Automatically assigned relevance labels.
+- Multilingual labels include translations.
+- Synthetic negative queries are relatively easy.
+- No independent human relevance review.
+- No universal superiority claim.
+- Source redistribution review remains pending.
+
+The production algorithm remains unchanged.
+
+---

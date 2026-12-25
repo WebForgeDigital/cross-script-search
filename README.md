@@ -8,6 +8,10 @@ A lightweight, zero-dependency TypeScript search engine for matching names and s
 
 Built by [WebForge Digital](https://webforge.am).
 
+[![npm version](https://img.shields.io/npm/v/@webforge-digital/cross-script-search)](https://www.npmjs.com/package/@webforge-digital/cross-script-search)
+[![npm downloads](https://img.shields.io/npm/dw/@webforge-digital/cross-script-search)](https://www.npmjs.com/package/@webforge-digital/cross-script-search)
+[![TypeScript](https://img.shields.io/badge/TypeScript-supported-blue.svg)](https://www.typescriptlang.org/)
+
 ## Why?
 
 Users often search for the same name using different alphabets, romanization conventions or spelling variations.
@@ -212,12 +216,54 @@ See [security documentation](docs/security.md).
 - [Contributing](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
 
+## Examples
+
+- [Basic cross-script search](examples/basic-search.mjs)
+- [Product catalog](examples/product-catalog.mjs)
+- [Custom language profile](examples/custom-profile.mjs)
+
+Run the examples using `npm run build` followed by
+`npm run test:examples`.
+
+## Documentation index
+
+See the [complete documentation index](docs/README.md).
+
+## Machine-readable documentation
+
+- [llms.txt](llms.txt): documentation index.
+- [llms-full.txt](llms-full.txt): consolidated technical documentation.
+
+Regenerate using `npm run docs:llms`.
+
+## Community and maintenance
+
+- [Support](SUPPORT.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Software citation](CITATION.cff)
+
 ## Author
 
 Kirill Bereznev — Founder of WebForge Digital.
 
 - [WebForge Digital](https://webforge.am)
 - [GitHub organization](https://github.com/WebForgeDigital)
+
+## Creator & Maintainer
+
+<img src="https://raw.githubusercontent.com/WebForgeDigital/cross-script-search/main/assets/kirill-bereznev.jpg" alt="Kirill Bereznev, Founder of WebForge Digital" width="120" align="left" />
+
+**Kirill Bereznev**
+
+Founder & Software Engineer at WebForge Digital.
+
+Creator of WebForge Cross-Script Search and WebForge Widget SDK.
+
+[Official website](https://webforge.am) ·
+[GitHub Organization](https://github.com/WebForgeDigital)
+
+<br clear="all" />
 
 ## License
 

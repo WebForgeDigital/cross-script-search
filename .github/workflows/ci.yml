@@ -29,10 +29,14 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - run: npm run research:verify
       - run: npm run typecheck
       - run: npm run format:check
       - run: npm test
       - run: npm run build
+      - run: npm run test:examples
+      - run: npm run docs:llms
+      - run: git diff --exit-code -- llms.txt llms-full.txt
       - run: npm audit --omit=dev
 
       - run: npx playwright install --with-deps chromium firefox webkit
