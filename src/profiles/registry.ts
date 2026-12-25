@@ -5,6 +5,20 @@ export function createProfileRegistry(input: readonly LanguageProfile[]): Profil
 
   const profiles = Object.freeze(
     input.map((profile) => {
+      if (
+        !profile ||
+        typeof profile !== "object" ||
+        typeof profile.id !== "string" ||
+        !Array.isArray(profile.scripts) ||
+        !profile.scripts.every(
+          (script) => typeof script === "string" && script.trim().length > 0,
+        ) ||
+        typeof profile.supports !== "function" ||
+        typeof profile.transliterate !== "function"
+      ) {
+        throw new TypeError("Invalid language profile");
+      }
+
       if (!profile.id.trim()) {
         throw new Error("Profile ID must not be empty");
       }

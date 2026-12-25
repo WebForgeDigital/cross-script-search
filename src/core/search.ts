@@ -81,6 +81,10 @@ export function createSearch<T extends SearchDocument = SearchDocument>(
     },
 
     addAll(documents: readonly T[]): void {
+      if (!Array.isArray(documents)) {
+        throw new TypeError("Documents must be an array");
+      }
+
       const batch = new Set<string>();
 
       const entries = documents.map((document) => {
@@ -114,6 +118,10 @@ export function createSearch<T extends SearchDocument = SearchDocument>(
     },
 
     remove(id: string): boolean {
+      if (typeof id !== "string") {
+        throw new TypeError("Invalid document ID");
+      }
+
       const removed = index.remove(id);
 
       if (removed) {
@@ -129,7 +137,15 @@ export function createSearch<T extends SearchDocument = SearchDocument>(
     },
 
     search(query: string, searchOptions: SearchOptions = {}): readonly SearchResult<T>[] {
-      const limit = searchOptions.limit ?? 10;
+      if (
+        searchOptions === null ||
+        typeof searchOptions !== "object" ||
+        Array.isArray(searchOptions)
+      ) {
+        throw new TypeError("Invalid search options");
+      }
+
+      const limit = searchOptions.limit === undefined ? 10 : searchOptions.limit;
 
       if (!Number.isSafeInteger(limit) || limit < 0) {
         throw new RangeError("Invalid search limit");
