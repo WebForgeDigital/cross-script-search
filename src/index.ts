@@ -3,3 +3,9 @@ export type { SearchDocument, SearchEngine, SearchOptions, SearchResult, MatchKi
 export type { LanguageProfile } from "./profiles/types";
 
 export type { SearchConfig } from "./core/options";
+
+export { armenian, russian, latin, defaultProfiles } from "./profiles";
+
+export { detectScript, detectScripts } from "./core/scripts";
+
+export type { WritingScript, DetectedScript } from "./core/scripts";
