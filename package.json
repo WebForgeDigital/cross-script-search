@@ -6,7 +6,11 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "research:dataset": "tsx research/datasets/inspect.ts",
+    "research:audit": "tsx research/datasets/audit.ts",
+    "research:freeze": "tsx research/datasets/freeze.ts",
+    "research:verify": "tsx research/datasets/verify.ts"
   },
   "repository": {
     "type": "git",
