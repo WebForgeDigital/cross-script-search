@@ -13,12 +13,12 @@ function baseline(name: string) {
 }
 
 describe("Orama benchmark adapters", () => {
-  it("creates six independent configurations", () => {
+  it("creates twelve independent configurations", () => {
     const engines = createOramaBaselines();
 
-    expect(engines).toHaveLength(6);
+    expect(engines).toHaveLength(12);
 
-    expect(new Set(engines.map((engine) => engine.name)).size).toBe(6);
+    expect(new Set(engines.map((engine) => engine.name)).size).toBe(12);
   });
 
   it("returns no results before building", async () => {
@@ -183,5 +183,92 @@ describe("Orama benchmark adapters", () => {
         expect(Number.isFinite(result.score)).toBe(true);
       }
     }
+  });
+});
+
+describe("Orama Unicode configurations", () => {
+  const documents = [
+    { id: "1", text: "Yerevan" },
+    { id: "2", text: "Երևան" },
+    { id: "3", text: "Москва" },
+    { id: "4", text: "Córdoba" },
+    { id: "5", text: "Գյումրի" },
+  ];
+
+  it.each([
+    "orama-unicode",
+    "orama-unicode-tolerance-1",
+    "orama-unicode-tolerance-2",
+    "orama-unicode-normalized",
+  ])("preserves multilingual matches in %s", async (name) => {
+    const engine = baseline(name);
+
+    await engine.build(documents);
+
+    for (const document of documents) {
+      const results = await engine.search(document.text, 5);
+
+      expect(results.some((result) => result.documentId === document.id)).toBe(true);
+    }
+  });
+
+  it("supports Cyrillic case normalization", async () => {
+    const engine = baseline("orama-unicode");
+
+    await engine.build(documents);
+
+    const results = await engine.search("МОСКВА", 5);
+
+    expect(results[0]?.documentId).toBe("3");
+  });
+
+  it("supports external diacritic normalization", async () => {
+    const engine = baseline("orama-unicode-normalized");
+
+    await engine.build(documents);
+
+    const results = await engine.search("Cordoba", 5);
+
+    expect(results.some((result) => result.documentId === "4")).toBe(true);
+  });
+
+  it("does not automatically transliterate Cyrillic", async () => {
+    const engine = baseline("orama-unicode");
+
+    await engine.build([{ id: "1", text: "Москва" }]);
+
+    expect(await engine.search("Moskva", 5)).toEqual([]);
+  });
+
+  it("rejects unrelated queries", async () => {
+    const engine = baseline("orama-unicode");
+
+    await engine.build(documents);
+
+    expect(await engine.search("Unknown", 5)).toEqual([]);
+  });
+
+  it("documents observed Unicode exact-mode limitations", async () => {
+    const engine = baseline("orama-unicode-exact");
+
+    await engine.build(documents);
+
+    expect(await engine.search("Երևան", 5)).toEqual([]);
+    expect(await engine.search("Москва", 5)).toEqual([]);
+    expect(await engine.search("Գյումրի", 5)).toEqual([]);
+
+    const latin = await engine.search("Yerevan", 5);
+
+    expect(latin[0]?.documentId).toBe("1");
+  });
+
+  it("supports creation of the Armenian language profile", async () => {
+    const engine = baseline("orama-armenian");
+
+    await engine.build(documents);
+
+    const results = await engine.search("Գյումրի", 5);
+
+    expect(results.some((result) => result.documentId === "5")).toBe(true);
   });
 });

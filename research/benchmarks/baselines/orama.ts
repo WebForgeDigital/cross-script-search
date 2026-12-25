@@ -9,16 +9,38 @@ interface OramaBaselineOptions {
   readonly exact?: boolean;
   readonly tolerance?: number;
   readonly normalize?: TextNormalizer;
-  readonly language?: "english" | "russian";
+  readonly language?: "english" | "russian" | "armenian";
+  readonly unicode?: boolean;
 }
 
-async function createDatabase(language: "english" | "russian") {
+export function tokenizeUnicode(raw: string): string[] {
+  return [
+    ...new Set(
+      raw
+        .normalize("NFKC")
+        .toLowerCase()
+        .match(/[\p{L}\p{M}\p{N}]+/gu) ?? [],
+    ),
+  ];
+}
+
+async function createDatabase(language: "english" | "russian" | "armenian", unicode: boolean) {
   return create({
     schema: {
       id: "string",
       text: "string",
     },
-    language,
+    ...(unicode
+      ? {
+          components: {
+            tokenizer: {
+              language,
+              normalizationCache: new Map<string, string>(),
+              tokenize: tokenizeUnicode,
+            },
+          },
+        }
+      : { language }),
   });
 }
 
@@ -31,7 +53,7 @@ export function createOramaEngine(options: OramaBaselineOptions): BenchmarkEngin
     name: options.name,
 
     async build(documents) {
-      database = await createDatabase(options.language ?? "english");
+      database = await createDatabase(options.language ?? "english", options.unicode ?? false);
 
       for (const document of documents) {
         const text = normalize(document.text);
@@ -105,6 +127,42 @@ export function createOramaBaselines(): BenchmarkEngine[] {
       name: "orama-russian",
       language: "russian",
       tolerance: 1,
+    }),
+
+    createOramaEngine({
+      name: "orama-armenian",
+      language: "armenian",
+      tolerance: 1,
+    }),
+
+    createOramaEngine({
+      name: "orama-unicode",
+      unicode: true,
+    }),
+
+    createOramaEngine({
+      name: "orama-unicode-exact",
+      unicode: true,
+      exact: true,
+    }),
+
+    createOramaEngine({
+      name: "orama-unicode-tolerance-1",
+      unicode: true,
+      tolerance: 1,
+    }),
+
+    createOramaEngine({
+      name: "orama-unicode-tolerance-2",
+      unicode: true,
+      tolerance: 2,
+    }),
+
+    createOramaEngine({
+      name: "orama-unicode-normalized",
+      unicode: true,
+      tolerance: 1,
+      normalize: foldDiacritics,
     }),
   ];
 }
