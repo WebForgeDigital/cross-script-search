@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite it."
+title: "WebForge Cross-Script Search"
+type: software
+authors:
+  - family-names: Bereznev
+    given-names: Kirill
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/WebForgeDigital/cross-script-search"
+url: "https://webforge.am"

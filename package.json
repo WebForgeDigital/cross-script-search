@@ -1,0 +1,91 @@
+{
+  "name": "@webforge-digital/cross-script-search",
+  "version": "0.1.0",
+  "description": "Lightweight zero-dependency cross-script fuzzy search for Armenian, Cyrillic and Latin text.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "research:dataset": "tsx research/datasets/inspect.ts",
+    "research:audit": "tsx research/datasets/audit.ts",
+    "research:freeze": "tsx research/datasets/freeze.ts",
+    "research:verify": "tsx research/datasets/verify.ts",
+    "research:baseline:exact": "tsx research/benchmarks/run-exact.ts",
+    "research:baselines": "tsx research/benchmarks/run-baselines.ts",
+    "research:failures": "tsx research/benchmarks/analyze-failures.ts",
+    "build": "tsup",
+    "prepack": "npm run build",
+    "test:package": "node scripts/package-smoke.mjs",
+    "docs:llms": "node scripts/generate-llms.mjs",
+    "test:examples": "node examples/basic-search.mjs && node examples/product-catalog.mjs && node examples/custom-profile.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WebForgeDigital/cross-script-search.git"
+  },
+  "keywords": [
+    "cross-script",
+    "search",
+    "fuzzy-search",
+    "transliteration",
+    "armenian",
+    "cyrillic",
+    "latin",
+    "multilingual",
+    "unicode",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "author": "Kirill Bereznev",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/WebForgeDigital/cross-script-search/issues"
+  },
+  "homepage": "https://github.com/WebForgeDigital/cross-script-search#readme",
+  "devDependencies": {
+    "@leeoniya/ufuzzy": "1.0.19",
+    "@orama/orama": "3.1.18",
+    "@types/node": "26.6.12",
+    "any-ascii": "0.3.3",
+    "flexsearch": "0.8.212",
+    "fuse.js": "7.5.0",
+    "minisearch": "7.3.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "transliteration": "2.7.0",
+    "tsup": "9.0.0",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "unidecode": "1.1.0",
+    "vitest": "5.1.2"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

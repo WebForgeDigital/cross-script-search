@@ -1,0 +1,55 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "docs/**"
+          - "**/*.md"
+          - "llms*.txt"
+
+"area: core":
+  - changed-files:
+      - any-glob-to-any-file: "src/core/**"
+
+"area: language-profiles":
+  - changed-files:
+      - any-glob-to-any-file: "src/profiles/**"
+
+"area: matching":
+  - changed-files:
+      - any-glob-to-any-file: "src/matching/**"
+
+"area: indexing":
+  - changed-files:
+      - any-glob-to-any-file: "src/indexing/**"
+
+research:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "research/**"
+          - "validation/**"
+          - "benchmarks/**"
+
+testing:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "tests/**"
+          - "scripts/package-smoke.mjs"
+
+"area: examples":
+  - changed-files:
+      - any-glob-to-any-file: "examples/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "package.json"
+          - "package-lock.json"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ".github/workflows/**"
+
+"area: release":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "CHANGELOG.md"
+          - ".github/workflows/publish.yml"

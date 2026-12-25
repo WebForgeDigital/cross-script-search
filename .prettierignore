@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+package-lock.json
+research/datasets/frozen/
+
+validation/datasets/*.json
+
+validation/sources/wikidata-raw.json
+
+validation/reports/*.json

@@ -1,0 +1,5055 @@
+{
+  "version": "0.1.0",
+  "sources": [
+    {
+      "id": "manual-corpus-v1",
+      "description": "Manually authored geographic names and synthetic search variants. Not collected from user search logs.",
+      "license": "MIT"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-yerevan",
+      "entityGroup": "yerevan",
+      "text": "Երևան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-gyumri",
+      "entityGroup": "gyumri",
+      "text": "Գյումրի",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-vanadzor",
+      "entityGroup": "vanadzor",
+      "text": "Վանաձոր",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-dilijan",
+      "entityGroup": "dilijan",
+      "text": "Դիլիջան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-sevan",
+      "entityGroup": "sevan",
+      "text": "Սևան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-goris",
+      "entityGroup": "goris",
+      "text": "Գորիս",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-kapan",
+      "entityGroup": "kapan",
+      "text": "Կապան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-armavir",
+      "entityGroup": "armavir",
+      "text": "Արմավիր",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-abovyan",
+      "entityGroup": "abovyan",
+      "text": "Աբովյան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-ashtarak",
+      "entityGroup": "ashtarak",
+      "text": "Աշտարակ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-artashat",
+      "entityGroup": "artashat",
+      "text": "Արտաշատ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-ijevan",
+      "entityGroup": "ijevan",
+      "text": "Իջևան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-hrazdan",
+      "entityGroup": "hrazdan",
+      "text": "Հրազդան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-masis",
+      "entityGroup": "masis",
+      "text": "Մասիս",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-sisian",
+      "entityGroup": "sisian",
+      "text": "Սիսիան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-tashir",
+      "entityGroup": "tashir",
+      "text": "Տաշիր",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-spitak",
+      "entityGroup": "spitak",
+      "text": "Սպիտակ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-alaverdi",
+      "entityGroup": "alaverdi",
+      "text": "Ալավերդի",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-stepanavan",
+      "entityGroup": "stepanavan",
+      "text": "Ստեփանավան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-martuni",
+      "entityGroup": "martuni",
+      "text": "Մարտունի",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-gavar",
+      "entityGroup": "gavar",
+      "text": "Գավառ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-vardenis",
+      "entityGroup": "vardenis",
+      "text": "Վարդենիս",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-chambarak",
+      "entityGroup": "chambarak",
+      "text": "Ճամբարակ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-berd",
+      "entityGroup": "berd",
+      "text": "Բերդ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-meghri",
+      "entityGroup": "meghri",
+      "text": "Մեղրի",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-jermuk",
+      "entityGroup": "jermuk",
+      "text": "Ջերմուկ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-vayk",
+      "entityGroup": "vayk",
+      "text": "Վայք",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-yeghegnadzor",
+      "entityGroup": "yeghegnadzor",
+      "text": "Եղեգնաձոր",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-aparan",
+      "entityGroup": "aparan",
+      "text": "Ապարան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-talin",
+      "entityGroup": "talin",
+      "text": "Թալին",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-charentsavan",
+      "entityGroup": "charentsavan",
+      "text": "Չարենցավան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-nor-hachn",
+      "entityGroup": "nor-hachn",
+      "text": "Նոր Հաճն",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-byureghavan",
+      "entityGroup": "byureghavan",
+      "text": "Բյուրեղավան",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-agarak",
+      "entityGroup": "agarak",
+      "text": "Ագարակ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-maralik",
+      "entityGroup": "maralik",
+      "text": "Մարալիկ",
+      "language": "hy",
+      "script": "Armenian",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-moscow",
+      "entityGroup": "moscow",
+      "text": "Москва",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-kazan",
+      "entityGroup": "kazan",
+      "text": "Казань",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-sochi",
+      "entityGroup": "sochi",
+      "text": "Сочи",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-omsk",
+      "entityGroup": "omsk",
+      "text": "Омск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-tomsk",
+      "entityGroup": "tomsk",
+      "text": "Томск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-tver",
+      "entityGroup": "tver",
+      "text": "Тверь",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-perm",
+      "entityGroup": "perm",
+      "text": "Пермь",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-ufa",
+      "entityGroup": "ufa",
+      "text": "Уфа",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-ryazan",
+      "entityGroup": "ryazan",
+      "text": "Рязань",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-yaroslavl",
+      "entityGroup": "yaroslavl",
+      "text": "Ярославль",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-novosibirsk",
+      "entityGroup": "novosibirsk",
+      "text": "Новосибирск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-chelyabinsk",
+      "entityGroup": "chelyabinsk",
+      "text": "Челябинск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-yekaterinburg",
+      "entityGroup": "yekaterinburg",
+      "text": "Екатеринбург",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-krasnoyarsk",
+      "entityGroup": "krasnoyarsk",
+      "text": "Красноярск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-vladivostok",
+      "entityGroup": "vladivostok",
+      "text": "Владивосток",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-khabarovsk",
+      "entityGroup": "khabarovsk",
+      "text": "Хабаровск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-irkutsk",
+      "entityGroup": "irkutsk",
+      "text": "Иркутск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-tyumen",
+      "entityGroup": "tyumen",
+      "text": "Тюмень",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-ulyanovsk",
+      "entityGroup": "ulyanovsk",
+      "text": "Ульяновск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-orenburg",
+      "entityGroup": "orenburg",
+      "text": "Оренбург",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-volgograd",
+      "entityGroup": "volgograd",
+      "text": "Волгоград",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-voronezh",
+      "entityGroup": "voronezh",
+      "text": "Воронеж",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-saratov",
+      "entityGroup": "saratov",
+      "text": "Саратов",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-samara",
+      "entityGroup": "samara",
+      "text": "Самара",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-bryansk",
+      "entityGroup": "bryansk",
+      "text": "Брянск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-kursk",
+      "entityGroup": "kursk",
+      "text": "Курск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-smolensk",
+      "entityGroup": "smolensk",
+      "text": "Смоленск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-pskov",
+      "entityGroup": "pskov",
+      "text": "Псков",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-murmansk",
+      "entityGroup": "murmansk",
+      "text": "Мурманск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-arkhangelsk",
+      "entityGroup": "arkhangelsk",
+      "text": "Архангельск",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-vologda",
+      "entityGroup": "vologda",
+      "text": "Вологда",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-kostroma",
+      "entityGroup": "kostroma",
+      "text": "Кострома",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-tambov",
+      "entityGroup": "tambov",
+      "text": "Тамбов",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-lipetsk",
+      "entityGroup": "lipetsk",
+      "text": "Липецк",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-stavropol",
+      "entityGroup": "stavropol",
+      "text": "Ставрополь",
+      "language": "ru",
+      "script": "Cyrillic",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-cordoba",
+      "entityGroup": "cordoba",
+      "text": "Córdoba",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-munich",
+      "entityGroup": "munich",
+      "text": "München",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-zurich",
+      "entityGroup": "zurich",
+      "text": "Zürich",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-malaga",
+      "entityGroup": "malaga",
+      "text": "Málaga",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-sao-paulo",
+      "entityGroup": "sao-paulo",
+      "text": "São Paulo",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "held-out",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-bogota",
+      "entityGroup": "bogota",
+      "text": "Bogotá",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-quebec",
+      "entityGroup": "quebec",
+      "text": "Québec",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-dusseldorf",
+      "entityGroup": "dusseldorf",
+      "text": "Düsseldorf",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-goteborg",
+      "entityGroup": "goteborg",
+      "text": "Göteborg",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "doc-reykjavik",
+      "entityGroup": "reykjavik",
+      "text": "Reykjavík",
+      "language": "en",
+      "script": "Latin",
+      "category": "city",
+      "split": "development",
+      "sourceId": "manual-corpus-v1"
+    }
+  ],
+  "queries": [
+    {
+      "id": "q-yerevan-1",
+      "text": "Երևան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yerevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yerevan-2",
+      "text": "Yerevan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yerevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yerevan-3",
+      "text": "Erevan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yerevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yerevan-4",
+      "text": "Yրևան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yerevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yerevan-5",
+      "text": "Yerevan Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gyumri-1",
+      "text": "Գյումրի",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-gyumri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gyumri-2",
+      "text": "Gyumri",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-gyumri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gyumri-3",
+      "text": "Gumri",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-gyumri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gyumri-4",
+      "text": "Gյումրի",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-gyumri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gyumri-5",
+      "text": "Gyumri Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vanadzor-1",
+      "text": "Վանաձոր",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vanadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vanadzor-2",
+      "text": "Vanadzor",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vanadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vanadzor-3",
+      "text": "Vanacor",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vanadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vanadzor-4",
+      "text": "Vանաձոր",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vanadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vanadzor-5",
+      "text": "zzq-vanadzor-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dilijan-1",
+      "text": "Դիլիջան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-dilijan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dilijan-2",
+      "text": "Dilijan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-dilijan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dilijan-3",
+      "text": "Dilidjan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-dilijan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dilijan-4",
+      "text": "Dիլիջան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-dilijan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dilijan-5",
+      "text": "Dilijan University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sevan-1",
+      "text": "Սևան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sevan-2",
+      "text": "Sevan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sevan-3",
+      "text": "Sևան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sevan-4",
+      "text": "Seան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sevan-5",
+      "text": "zzq-sevan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goris-1",
+      "text": "Գորիս",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goris"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goris-2",
+      "text": "Goris",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goris"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goris-3",
+      "text": "Gորիս",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goris"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goris-4",
+      "text": "Goրիս",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goris"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goris-5",
+      "text": "Goris University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kapan-1",
+      "text": "Կապան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kapan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kapan-2",
+      "text": "Kapan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kapan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kapan-3",
+      "text": "Qapan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kapan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kapan-4",
+      "text": "Kaan",
+      "language": "en",
+      "category": "ambiguous",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kapan",
+        "doc-kazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kapan-5",
+      "text": "zzq-kapan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-armavir-1",
+      "text": "Արմավիր",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-armavir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-armavir-2",
+      "text": "Armavir",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-armavir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-armavir-3",
+      "text": "Aրմավիր",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-armavir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-armavir-4",
+      "text": "Arմավիր",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-armavir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-armavir-5",
+      "text": "zzq-armavir-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-abovyan-1",
+      "text": "Աբովյան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-abovyan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-abovyan-2",
+      "text": "Abovyan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-abovyan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-abovyan-3",
+      "text": "Abovian",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-abovyan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-abovyan-4",
+      "text": "Aբովյան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-abovyan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-abovyan-5",
+      "text": "Abovyan Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ashtarak-1",
+      "text": "Աշտարակ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ashtarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ashtarak-2",
+      "text": "Ashtarak",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ashtarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ashtarak-3",
+      "text": "Ashtaraq",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ashtarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ashtarak-4",
+      "text": "Aշտարակ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ashtarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ashtarak-5",
+      "text": "zzq-ashtarak-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-artashat-1",
+      "text": "Արտաշատ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-artashat"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-artashat-2",
+      "text": "Artashat",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-artashat"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-artashat-3",
+      "text": "Artachat",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-artashat"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-artashat-4",
+      "text": "Aրտաշատ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-artashat"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-artashat-5",
+      "text": "Artashat Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ijevan-1",
+      "text": "Իջևան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ijevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ijevan-2",
+      "text": "Ijevan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ijevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ijevan-3",
+      "text": "Idjevan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ijevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ijevan-4",
+      "text": "Iջևան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ijevan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ijevan-5",
+      "text": "zzq-ijevan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-hrazdan-1",
+      "text": "Հրազդան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-hrazdan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-hrazdan-2",
+      "text": "Hrazdan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-hrazdan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-hrazdan-3",
+      "text": "Razdan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-hrazdan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-hrazdan-4",
+      "text": "Hրազդան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-hrazdan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-hrazdan-5",
+      "text": "Hrazdan Station",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-masis-1",
+      "text": "Մասիս",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-masis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-masis-2",
+      "text": "Masis",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-masis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-masis-3",
+      "text": "Massis",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-masis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-masis-4",
+      "text": "Mասիս",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-masis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-masis-5",
+      "text": "zzq-masis-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sisian-1",
+      "text": "Սիսիան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sisian"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sisian-2",
+      "text": "Sisian",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sisian"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sisian-3",
+      "text": "Sisyan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sisian"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sisian-4",
+      "text": "Sիսիան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sisian"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sisian-5",
+      "text": "Sisian Hotel",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tashir-1",
+      "text": "Տաշիր",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tashir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tashir-2",
+      "text": "Tashir",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tashir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tashir-3",
+      "text": "Tachir",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tashir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tashir-4",
+      "text": "Tաշիր",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tashir"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tashir-5",
+      "text": "zzq-tashir-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-spitak-1",
+      "text": "Սպիտակ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-spitak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-spitak-2",
+      "text": "Spitak",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-spitak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-spitak-3",
+      "text": "Spitaq",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-spitak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-spitak-4",
+      "text": "Sպիտակ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-spitak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-spitak-5",
+      "text": "Spitak Restaurant",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-alaverdi-1",
+      "text": "Ալավերդի",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-alaverdi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-alaverdi-2",
+      "text": "Alaverdi",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-alaverdi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-alaverdi-3",
+      "text": "Alaverdy",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-alaverdi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-alaverdi-4",
+      "text": "Aլավերդի",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-alaverdi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-alaverdi-5",
+      "text": "zzq-alaverdi-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stepanavan-1",
+      "text": "Ստեփանավան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stepanavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stepanavan-2",
+      "text": "Stepanavan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stepanavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stepanavan-3",
+      "text": "Stepanawan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stepanavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stepanavan-4",
+      "text": "Sտեփանավան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stepanavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stepanavan-5",
+      "text": "Stepanavan Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-martuni-1",
+      "text": "Մարտունի",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-martuni"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-martuni-2",
+      "text": "Martuni",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-martuni"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-martuni-3",
+      "text": "Martuny",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-martuni"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-martuni-4",
+      "text": "Mարտունի",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-martuni"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-martuni-5",
+      "text": "zzq-martuni-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gavar-1",
+      "text": "Գավառ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-gavar"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gavar-2",
+      "text": "Gavar",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-gavar"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gavar-3",
+      "text": "Gavarr",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-gavar"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gavar-4",
+      "text": "Gավառ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-gavar"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-gavar-5",
+      "text": "Gavar Stadium",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vardenis-1",
+      "text": "Վարդենիս",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vardenis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vardenis-2",
+      "text": "Vardenis",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vardenis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vardenis-3",
+      "text": "Vardeniss",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vardenis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vardenis-4",
+      "text": "Vարդենիս",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vardenis"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vardenis-5",
+      "text": "zzq-vardenis-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chambarak-1",
+      "text": "Ճամբարակ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chambarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chambarak-2",
+      "text": "Chambarak",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chambarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chambarak-3",
+      "text": "Jambarak",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chambarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chambarak-4",
+      "text": "Cամբարակ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chambarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chambarak-5",
+      "text": "Chambarak Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-berd-1",
+      "text": "Բերդ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-berd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-berd-2",
+      "text": "Berd",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-berd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-berd-3",
+      "text": "Bert",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-berd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-berd-4",
+      "text": "Bերդ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-berd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-berd-5",
+      "text": "Berd Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-meghri-1",
+      "text": "Մեղրի",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-meghri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-meghri-2",
+      "text": "Meghri",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-meghri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-meghri-3",
+      "text": "Megri",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-meghri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-meghri-4",
+      "text": "Meղրի",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-meghri"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-meghri-5",
+      "text": "zzq-meghri-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-jermuk-1",
+      "text": "Ջերմուկ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-jermuk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-jermuk-2",
+      "text": "Jermuk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-jermuk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-jermuk-3",
+      "text": "Djermuk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-jermuk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-jermuk-4",
+      "text": "Jերմուկ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-jermuk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-jermuk-5",
+      "text": "zzq-jermuk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vayk-1",
+      "text": "Վայք",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vayk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vayk-2",
+      "text": "Vayk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vayk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vayk-3",
+      "text": "Vaiq",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vayk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vayk-4",
+      "text": "Vայք",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vayk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vayk-5",
+      "text": "Vayk University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yeghegnadzor-1",
+      "text": "Եղեգնաձոր",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yeghegnadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yeghegnadzor-2",
+      "text": "Yeghegnadzor",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yeghegnadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yeghegnadzor-3",
+      "text": "Eghegnadzor",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yeghegnadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yeghegnadzor-4",
+      "text": "Yղեգնաձոր",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yeghegnadzor"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yeghegnadzor-5",
+      "text": "Yeghegnadzor Station",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-aparan-1",
+      "text": "Ապարան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-aparan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-aparan-2",
+      "text": "Aparan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-aparan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-aparan-3",
+      "text": "Abaran",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-aparan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-aparan-4",
+      "text": "Aպարան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-aparan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-aparan-5",
+      "text": "zzq-aparan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-talin-1",
+      "text": "Թալին",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-talin"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-talin-2",
+      "text": "Talin",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-talin"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-talin-3",
+      "text": "Thalin",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-talin"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-talin-4",
+      "text": "Tալին",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-talin"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-talin-5",
+      "text": "Talin Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-charentsavan-1",
+      "text": "Չարենցավան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-charentsavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-charentsavan-2",
+      "text": "Charentsavan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-charentsavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-charentsavan-3",
+      "text": "Charencavan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-charentsavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-charentsavan-4",
+      "text": "Cարենցավան",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-charentsavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-charentsavan-5",
+      "text": "zzq-charentsavan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-nor-hachn-1",
+      "text": "Նոր Հաճն",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-nor-hachn"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-nor-hachn-2",
+      "text": "Nor Hachn",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-nor-hachn"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-nor-hachn-3",
+      "text": "Nor Hajn",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-nor-hachn"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-nor-hachn-4",
+      "text": "Nոր Հաճն",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-nor-hachn"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-nor-hachn-5",
+      "text": "zzq-nor-hachn-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-byureghavan-1",
+      "text": "Բյուրեղավան",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-byureghavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-byureghavan-2",
+      "text": "Byureghavan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-byureghavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-byureghavan-3",
+      "text": "Biureghavan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-byureghavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-byureghavan-4",
+      "text": "Byurehavan",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-byureghavan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-byureghavan-5",
+      "text": "Byureghavan Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-agarak-1",
+      "text": "Ագարակ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-agarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-agarak-2",
+      "text": "Agarak",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-agarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-agarak-3",
+      "text": "Agaraq",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-agarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-agarak-4",
+      "text": "Aգարակ",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-agarak"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-agarak-5",
+      "text": "Agarak Hotel",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-maralik-1",
+      "text": "Մարալիկ",
+      "language": "hy",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-maralik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-maralik-2",
+      "text": "Maralik",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-maralik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-maralik-3",
+      "text": "Maraliq",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-maralik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-maralik-4",
+      "text": "Marlik",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-maralik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-maralik-5",
+      "text": "zzq-maralik-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-moscow-1",
+      "text": "Москва",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-moscow"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-moscow-2",
+      "text": "Moskva",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-moscow"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-moscow-3",
+      "text": "Moskwa",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-moscow"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-moscow-4",
+      "text": "Mosva",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-moscow"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-moscow-5",
+      "text": "Moskva Station",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kazan-1",
+      "text": "Казань",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kazan-2",
+      "text": "Kazan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kazan-3",
+      "text": "Kazan'",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kazan-4",
+      "text": "Kzan",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kazan-5",
+      "text": "zzq-kazan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sochi-1",
+      "text": "Сочи",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sochi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sochi-2",
+      "text": "Sochi",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sochi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sochi-3",
+      "text": "Sotchi",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sochi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sochi-4",
+      "text": "Sohi",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-sochi"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sochi-5",
+      "text": "Sochi Hotel",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-omsk-1",
+      "text": "Омск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-omsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-omsk-2",
+      "text": "Omsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-omsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-omsk-3",
+      "text": "Omk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-omsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-omsk-4",
+      "text": "Omск",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-omsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-omsk-5",
+      "text": "zzq-omsk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tomsk-1",
+      "text": "Томск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tomsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tomsk-2",
+      "text": "Tomsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tomsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tomsk-3",
+      "text": "Tosk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tomsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tomsk-4",
+      "text": "Toмск",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tomsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tomsk-5",
+      "text": "Tomsk Restaurant",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tver-1",
+      "text": "Тверь",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tver"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tver-2",
+      "text": "Tver",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tver"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tver-3",
+      "text": "Tver'",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tver"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tver-4",
+      "text": "Tvr",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tver"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tver-5",
+      "text": "zzq-tver-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-perm-1",
+      "text": "Пермь",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-perm"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-perm-2",
+      "text": "Perm",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-perm"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-perm-3",
+      "text": "Perm'",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-perm"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-perm-4",
+      "text": "Pem",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-perm"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-perm-5",
+      "text": "zzq-perm-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ufa-1",
+      "text": "Уфа",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ufa"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ufa-2",
+      "text": "Ufa",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ufa"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ufa-3",
+      "text": "Oufa",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ufa"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ufa-4",
+      "text": "Ufaa",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ufa"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ufa-5",
+      "text": "Ufa Stadium",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ryazan-1",
+      "text": "Рязань",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ryazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ryazan-2",
+      "text": "Ryazan",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ryazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ryazan-3",
+      "text": "Riazan",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ryazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ryazan-4",
+      "text": "Ryaan",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ryazan"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ryazan-5",
+      "text": "zzq-ryazan-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yaroslavl-1",
+      "text": "Ярославль",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yaroslavl"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yaroslavl-2",
+      "text": "Yaroslavl",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yaroslavl"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yaroslavl-3",
+      "text": "Iaroslavl",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yaroslavl"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yaroslavl-4",
+      "text": "Yarolavl",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-yaroslavl"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yaroslavl-5",
+      "text": "Yaroslavl Restaurant",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-novosibirsk-1",
+      "text": "Новосибирск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-novosibirsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-novosibirsk-2",
+      "text": "Novosibirsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-novosibirsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-novosibirsk-3",
+      "text": "Novossibirsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-novosibirsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-novosibirsk-4",
+      "text": "Novosbirsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-novosibirsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-novosibirsk-5",
+      "text": "zzq-novosibirsk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chelyabinsk-1",
+      "text": "Челябинск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chelyabinsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chelyabinsk-2",
+      "text": "Chelyabinsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chelyabinsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chelyabinsk-3",
+      "text": "Cheliabinsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chelyabinsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chelyabinsk-4",
+      "text": "Chelybinsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-chelyabinsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-chelyabinsk-5",
+      "text": "Chelyabinsk Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yekaterinburg-1",
+      "text": "Екатеринбург",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yekaterinburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yekaterinburg-2",
+      "text": "Yekaterinburg",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yekaterinburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yekaterinburg-3",
+      "text": "Ekaterinburg",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yekaterinburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yekaterinburg-4",
+      "text": "Yekateinburg",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-yekaterinburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-yekaterinburg-5",
+      "text": "zzq-yekaterinburg-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-krasnoyarsk-1",
+      "text": "Красноярск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-krasnoyarsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-krasnoyarsk-2",
+      "text": "Krasnoyarsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-krasnoyarsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-krasnoyarsk-3",
+      "text": "Krasnoiarsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-krasnoyarsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-krasnoyarsk-4",
+      "text": "Krasnyarsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-krasnoyarsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-krasnoyarsk-5",
+      "text": "Krasnoyarsk University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vladivostok-1",
+      "text": "Владивосток",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vladivostok"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vladivostok-2",
+      "text": "Vladivostok",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vladivostok"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vladivostok-3",
+      "text": "Wladiwostok",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vladivostok"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vladivostok-4",
+      "text": "Vladiostok",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-vladivostok"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vladivostok-5",
+      "text": "Vladivostok Stadium",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-khabarovsk-1",
+      "text": "Хабаровск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-khabarovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-khabarovsk-2",
+      "text": "Khabarovsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-khabarovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-khabarovsk-3",
+      "text": "Habarovsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-khabarovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-khabarovsk-4",
+      "text": "Khabaovsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-khabarovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-khabarovsk-5",
+      "text": "zzq-khabarovsk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-irkutsk-1",
+      "text": "Иркутск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-irkutsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-irkutsk-2",
+      "text": "Irkutsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-irkutsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-irkutsk-3",
+      "text": "Irkoutsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-irkutsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-irkutsk-4",
+      "text": "Irktsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-irkutsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-irkutsk-5",
+      "text": "zzq-irkutsk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tyumen-1",
+      "text": "Тюмень",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-tyumen"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tyumen-2",
+      "text": "Tyumen",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-tyumen"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tyumen-3",
+      "text": "Tiumen",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-tyumen"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tyumen-4",
+      "text": "Tyuen",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-tyumen"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tyumen-5",
+      "text": "Tyumen Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ulyanovsk-1",
+      "text": "Ульяновск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ulyanovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ulyanovsk-2",
+      "text": "Ulyanovsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ulyanovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ulyanovsk-3",
+      "text": "Ulianovsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ulyanovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ulyanovsk-4",
+      "text": "Ulyaovsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-ulyanovsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-ulyanovsk-5",
+      "text": "Ulyanovsk Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-orenburg-1",
+      "text": "Оренбург",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-orenburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-orenburg-2",
+      "text": "Orenburg",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-orenburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-orenburg-3",
+      "text": "Orenbourg",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-orenburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-orenburg-4",
+      "text": "Orenurg",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-orenburg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-orenburg-5",
+      "text": "zzq-orenburg-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-volgograd-1",
+      "text": "Волгоград",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-volgograd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-volgograd-2",
+      "text": "Volgograd",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-volgograd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-volgograd-3",
+      "text": "Wolgograd",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-volgograd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-volgograd-4",
+      "text": "Volggrad",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-volgograd"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-volgograd-5",
+      "text": "Volgograd Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-voronezh-1",
+      "text": "Воронеж",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-voronezh"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-voronezh-2",
+      "text": "Voronezh",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-voronezh"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-voronezh-3",
+      "text": "Voronej",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-voronezh"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-voronezh-4",
+      "text": "Voroezh",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-voronezh"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-voronezh-5",
+      "text": "zzq-voronezh-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-saratov-1",
+      "text": "Саратов",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-saratov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-saratov-2",
+      "text": "Saratov",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-saratov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-saratov-3",
+      "text": "Saratow",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-saratov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-saratov-4",
+      "text": "Sartov",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-saratov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-saratov-5",
+      "text": "zzq-saratov-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-samara-1",
+      "text": "Самара",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-samara"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-samara-2",
+      "text": "Samara",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-samara"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-samara-3",
+      "text": "Samra",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-samara"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-samara-4",
+      "text": "Saмара",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-samara"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-samara-5",
+      "text": "Samara Station",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bryansk-1",
+      "text": "Брянск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-bryansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bryansk-2",
+      "text": "Bryansk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-bryansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bryansk-3",
+      "text": "Briansk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-bryansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bryansk-4",
+      "text": "Brynsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-bryansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bryansk-5",
+      "text": "Bryansk University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kursk-1",
+      "text": "Курск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-kursk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kursk-2",
+      "text": "Kursk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-kursk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kursk-3",
+      "text": "Koursk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-kursk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kursk-4",
+      "text": "Kusk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-kursk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kursk-5",
+      "text": "zzq-kursk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-smolensk-1",
+      "text": "Смоленск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-smolensk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-smolensk-2",
+      "text": "Smolensk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-smolensk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-smolensk-3",
+      "text": "Smolnsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-smolensk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-smolensk-4",
+      "text": "Smоленск",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-smolensk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-smolensk-5",
+      "text": "zzq-smolensk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-pskov-1",
+      "text": "Псков",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-pskov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-pskov-2",
+      "text": "Pskov",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-pskov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-pskov-3",
+      "text": "Pskow",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-pskov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-pskov-4",
+      "text": "Psov",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-pskov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-pskov-5",
+      "text": "Pskov Hotel",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-murmansk-1",
+      "text": "Мурманск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-murmansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-murmansk-2",
+      "text": "Murmansk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-murmansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-murmansk-3",
+      "text": "Mourmansk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-murmansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-murmansk-4",
+      "text": "Murmnsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-murmansk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-murmansk-5",
+      "text": "zzq-murmansk-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-arkhangelsk-1",
+      "text": "Архангельск",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-arkhangelsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-arkhangelsk-2",
+      "text": "Arkhangelsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-arkhangelsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-arkhangelsk-3",
+      "text": "Arhangelsk",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-arkhangelsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-arkhangelsk-4",
+      "text": "Arkhagelsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-arkhangelsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-arkhangelsk-5",
+      "text": "Arkhangelsk Restaurant",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vologda-1",
+      "text": "Вологда",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vologda"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vologda-2",
+      "text": "Vologda",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vologda"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vologda-3",
+      "text": "Wologda",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vologda"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vologda-4",
+      "text": "Volgda",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-vologda"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-vologda-5",
+      "text": "zzq-vologda-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kostroma-1",
+      "text": "Кострома",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kostroma"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kostroma-2",
+      "text": "Kostroma",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kostroma"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kostroma-3",
+      "text": "Kostoma",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kostroma"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kostroma-4",
+      "text": "Koстрома",
+      "language": "en",
+      "category": "mixed-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-kostroma"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-kostroma-5",
+      "text": "Kostroma Stadium",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tambov-1",
+      "text": "Тамбов",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tambov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tambov-2",
+      "text": "Tambov",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tambov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tambov-3",
+      "text": "Tambow",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tambov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tambov-4",
+      "text": "Tamov",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-tambov"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-tambov-5",
+      "text": "zzq-tambov-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-lipetsk-1",
+      "text": "Липецк",
+      "language": "ru",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-lipetsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-lipetsk-2",
+      "text": "Lipetsk",
+      "language": "en",
+      "category": "cross-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-lipetsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-lipetsk-3",
+      "text": "Lipeck",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-lipetsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-lipetsk-4",
+      "text": "Liptsk",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-lipetsk"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-lipetsk-5",
+      "text": "Lipetsk Airport",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stavropol-1",
+      "text": "Ставрополь",
+      "language": "ru",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stavropol"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stavropol-2",
+      "text": "Stavropol",
+      "language": "en",
+      "category": "cross-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stavropol"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stavropol-3",
+      "text": "Stawropol",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stavropol"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stavropol-4",
+      "text": "Stavopol",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-stavropol"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-stavropol-5",
+      "text": "Stavropol Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-cordoba-1",
+      "text": "Córdoba",
+      "language": "en",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-cordoba"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-cordoba-2",
+      "text": "Cordoba",
+      "language": "en",
+      "category": "diacritic",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-cordoba"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-cordoba-3",
+      "text": "Coroba",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-cordoba"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-cordoba-4",
+      "text": "Córoba",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-cordoba"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-cordoba-5",
+      "text": "zzq-cordoba-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-munich-1",
+      "text": "München",
+      "language": "en",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-munich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-munich-2",
+      "text": "Munchen",
+      "language": "en",
+      "category": "diacritic",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-munich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-munich-3",
+      "text": "Muenchen",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-munich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-munich-4",
+      "text": "Munhen",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-munich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-munich-5",
+      "text": "Munchen Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-zurich-1",
+      "text": "Zürich",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-zurich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-zurich-2",
+      "text": "Zurich",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-zurich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-zurich-3",
+      "text": "Zuerich",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-zurich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-zurich-4",
+      "text": "Zurch",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-zurich"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-zurich-5",
+      "text": "zzq-zurich-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-malaga-1",
+      "text": "Málaga",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-malaga"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-malaga-2",
+      "text": "Malaga",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-malaga"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-malaga-3",
+      "text": "Malga",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-malaga"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-malaga-4",
+      "text": "Málga",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-malaga"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-malaga-5",
+      "text": "Malaga University",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sao-paulo-1",
+      "text": "São Paulo",
+      "language": "en",
+      "category": "original-script",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-sao-paulo"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sao-paulo-2",
+      "text": "Sao Paulo",
+      "language": "en",
+      "category": "diacritic",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-sao-paulo"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sao-paulo-3",
+      "text": "Sao aulo",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-sao-paulo"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sao-paulo-4",
+      "text": "São aulo",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "held-out",
+      "relevantDocumentIds": [
+        "doc-sao-paulo"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-sao-paulo-5",
+      "text": "zzq-sao-paulo-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "held-out",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bogota-1",
+      "text": "Bogotá",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-bogota"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bogota-2",
+      "text": "Bogota",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-bogota"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bogota-3",
+      "text": "Bogta",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-bogota"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bogota-4",
+      "text": "Bogtá",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-bogota"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-bogota-5",
+      "text": "zzq-bogota-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-quebec-1",
+      "text": "Québec",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-quebec"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-quebec-2",
+      "text": "Quebec",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-quebec"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-quebec-3",
+      "text": "Queec",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-quebec"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-quebec-4",
+      "text": "Quéec",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-quebec"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-quebec-5",
+      "text": "Quebec Hospital",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dusseldorf-1",
+      "text": "Düsseldorf",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-dusseldorf"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dusseldorf-2",
+      "text": "Dusseldorf",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-dusseldorf"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dusseldorf-3",
+      "text": "Duesseldorf",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-dusseldorf"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dusseldorf-4",
+      "text": "Dussedorf",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-dusseldorf"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-dusseldorf-5",
+      "text": "zzq-dusseldorf-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goteborg-1",
+      "text": "Göteborg",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goteborg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goteborg-2",
+      "text": "Goteborg",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goteborg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goteborg-3",
+      "text": "Goeteborg",
+      "language": "en",
+      "category": "alternative-romanization",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goteborg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goteborg-4",
+      "text": "Goteorg",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-goteborg"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-goteborg-5",
+      "text": "Goteborg Museum",
+      "language": "en",
+      "category": "hard-negative",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-reykjavik-1",
+      "text": "Reykjavík",
+      "language": "en",
+      "category": "original-script",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-reykjavik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-reykjavik-2",
+      "text": "Reykjavik",
+      "language": "en",
+      "category": "diacritic",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-reykjavik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-reykjavik-3",
+      "text": "Reykavik",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-reykjavik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-reykjavik-4",
+      "text": "Reykavík",
+      "language": "en",
+      "category": "typographical-error",
+      "split": "development",
+      "relevantDocumentIds": [
+        "doc-reykjavik"
+      ],
+      "sourceId": "manual-corpus-v1"
+    },
+    {
+      "id": "q-reykjavik-5",
+      "text": "zzq-reykjavik-unknown",
+      "language": "en",
+      "category": "no-match",
+      "split": "development",
+      "relevantDocumentIds": [],
+      "sourceId": "manual-corpus-v1"
+    }
+  ]
+}

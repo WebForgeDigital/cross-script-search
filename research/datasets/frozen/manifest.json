@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "filename": "dataset-v0.1.0.json",
+  "sha256": "74c4f819002794f8a461639a82f5e69deb1f376b348a692698b182d1c68d0f11",
+  "documents": 80,
+  "queries": 400,
+  "development": {
+    "documents": 56,
+    "queries": 280
+  },
+  "heldOut": {
+    "documents": 24,
+    "queries": 120
+  }
+}
