@@ -12,7 +12,8 @@
     "research:freeze": "tsx research/datasets/freeze.ts",
     "research:verify": "tsx research/datasets/verify.ts",
     "research:baseline:exact": "tsx research/benchmarks/run-exact.ts",
-    "research:baselines": "tsx research/benchmarks/run-baselines.ts"
+    "research:baselines": "tsx research/benchmarks/run-baselines.ts",
+    "research:failures": "tsx research/benchmarks/analyze-failures.ts"
   },
   "repository": {
     "type": "git",
