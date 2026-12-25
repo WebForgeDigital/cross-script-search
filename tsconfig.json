@@ -17,5 +17,11 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["research/**/*.ts", "src/**/*.ts", "tests/**/*.ts", "benchmarks/**/*.ts"]
+  "include": [
+    "research/**/*.ts",
+    "src/**/*.ts",
+    "tests/**/*.ts",
+    "benchmarks/**/*.ts",
+    "validation/**/*.ts"
+  ]
 }
