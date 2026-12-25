@@ -1,4 +1,7 @@
-import type { BenchmarkDocument, BenchmarkQuery } from "../datasets/types";
+export interface SearchDocument {
+  readonly id: string;
+  readonly text: string;
+}
 
 export interface SearchResult {
   readonly documentId: string;
@@ -8,12 +11,9 @@ export interface SearchResult {
 export interface BenchmarkEngine {
   readonly name: string;
 
-  build(documents: readonly BenchmarkDocument[]): void | Promise<void>;
+  build(documents: readonly SearchDocument[]): void | Promise<void>;
 
-  search(
-    query: BenchmarkQuery,
-    limit: number,
-  ): readonly SearchResult[] | Promise<readonly SearchResult[]>;
+  search(query: string, limit: number): readonly SearchResult[] | Promise<readonly SearchResult[]>;
 }
 
 export interface BenchmarkMetrics {

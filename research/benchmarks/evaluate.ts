@@ -73,11 +73,24 @@ export async function evaluateEngine(
     throw new Error(`Empty evaluation split: ${split}`);
   }
 
-  const documentIds = new Set(documents.map((document) => document.id));
+  const originalIds = new Map<string, string>();
+
+  const searchDocuments = documents.map((document, index) => {
+    const id = `item-${index + 1}`;
+
+    originalIds.set(id, document.id);
+
+    return {
+      id,
+      text: document.text,
+    };
+  });
+
+  const documentIds = new Set(searchDocuments.map((document) => document.id));
 
   const buildStarted = performance.now();
 
-  await engine.build(documents);
+  await engine.build(searchDocuments);
 
   const indexBuildTimeMs = performance.now() - buildStarted;
 
@@ -94,11 +107,24 @@ export async function evaluateEngine(
   for (const query of queries) {
     const started = performance.now();
 
-    const results = await engine.search(query, 5);
+    const rawResults = await engine.search(query.text, 5);
 
     latencies.push(performance.now() - started);
 
-    validateResults(results, documentIds, 5);
+    validateResults(rawResults, documentIds, 5);
+
+    const results = rawResults.map((result) => {
+      const documentId = originalIds.get(result.documentId);
+
+      if (!documentId) {
+        throw new Error("Missing original document ID");
+      }
+
+      return {
+        documentId,
+        score: result.score,
+      };
+    });
 
     const relevant = new Set(query.relevantDocumentIds);
 

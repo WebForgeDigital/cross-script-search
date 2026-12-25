@@ -72,7 +72,12 @@ function mockEngine(
     name: "mock",
     build() {},
     search(query) {
-      return query.id === "q-1" ? positive : negative;
+      const results = query === "Yerevan" ? positive : negative;
+
+      return results.map((result) => ({
+        ...result,
+        documentId: result.documentId.replace(/^doc-/, "item-"),
+      }));
     },
   };
 }
@@ -199,5 +204,88 @@ describe("benchmark evaluation", () => {
     expect(() =>
       validateResults([{ documentId: "doc-1", score: 1 }], new Set(["doc-1"]), 0),
     ).toThrow("Search result limit exceeded");
+  });
+});
+
+describe("benchmark input isolation", () => {
+  it("exposes only opaque IDs and document text", async () => {
+    const engine: BenchmarkEngine = {
+      name: "isolation-test",
+
+      build(documents) {
+        expect(documents).toEqual([
+          { id: "item-1", text: "Երևան" },
+          { id: "item-2", text: "Գյումրի" },
+        ]);
+
+        for (const document of documents) {
+          expect(Object.keys(document).sort()).toEqual(["id", "text"]);
+        }
+      },
+
+      search() {
+        return [];
+      },
+    };
+
+    await evaluateEngine(engine, dataset, "development");
+  });
+
+  it("passes only raw query text and result limit", async () => {
+    const received: string[] = [];
+
+    const engine: BenchmarkEngine = {
+      name: "query-isolation-test",
+
+      build() {},
+
+      search(query, limit) {
+        expect(typeof query).toBe("string");
+        expect(limit).toBe(5);
+
+        received.push(query);
+
+        return [];
+      },
+    };
+
+    await evaluateEngine(engine, dataset, "development");
+
+    expect(received).toEqual(["Yerevan", "Unknown"]);
+  });
+
+  it("maps opaque IDs back to relevance labels", async () => {
+    const engine: BenchmarkEngine = {
+      name: "mapping-test",
+
+      build() {},
+
+      search(query) {
+        return query === "Yerevan" ? [{ documentId: "item-1", score: 1 }] : [];
+      },
+    };
+
+    const metrics = await evaluateEngine(engine, dataset, "development");
+
+    expect(metrics.recallAt1).toBe(1);
+    expect(metrics.recallAt5).toBe(1);
+    expect(metrics.meanReciprocalRank).toBe(1);
+    expect(metrics.falsePositiveRate).toBe(0);
+  });
+
+  it("rejects original semantic document IDs", async () => {
+    const engine: BenchmarkEngine = {
+      name: "semantic-id-test",
+
+      build() {},
+
+      search() {
+        return [{ documentId: "doc-1", score: 1 }];
+      },
+    };
+
+    await expect(evaluateEngine(engine, dataset, "development")).rejects.toThrow(
+      "Unknown result document",
+    );
   });
 });
