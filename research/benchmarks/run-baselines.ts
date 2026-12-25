@@ -10,6 +10,7 @@ import { createUFuzzyBaselines } from "./baselines/ufuzzy";
 import { createOramaBaselines } from "./baselines/orama";
 import { createTransliterationBaselines } from "./baselines/transliteration";
 import { createEnsembleBaselines } from "./baselines/ensemble";
+import { createEditDistanceBaselines } from "./baselines/edit-distance";
 
 const dataset = generateDataset();
 
@@ -22,6 +23,7 @@ const engines = [
   ...createOramaBaselines(),
   ...createTransliterationBaselines(),
   ...createEnsembleBaselines(),
+  ...createEditDistanceBaselines(),
 ];
 
 const rows = [];
