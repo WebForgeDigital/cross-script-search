@@ -56,7 +56,7 @@
     "prettier": "3.10.3",
     "transliteration": "2.7.0",
     "tsup": "9.0.0",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typescript": "6.0.3",
     "unidecode": "1.1.0",
     "vitest": "5.1.2"
